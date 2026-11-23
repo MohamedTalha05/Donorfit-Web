@@ -1,8 +1,10 @@
 import stripeLogo from '../assets/integrations/stripe.svg';
-import paypalLogo from '../assets/integrations/paypal.svg';
+import paypalLogo from '../assets/integrations/paypal.png';
 import gocardlessLogo from '../assets/integrations/gocardless.svg';
 import micropaymentLogo from '../assets/integrations/micropayment.svg';
 import mollieLogo from '../assets/integrations/mollie.png';
+import payrexxLogo from '../assets/integrations/payrexx.png';
+import razorpayLogo from '../assets/integrations/razorpay.png';
 import brevoLogo from '../assets/integrations/brevo.png';
 import mailchimpLogo from '../assets/integrations/mailchimp.svg';
 
@@ -25,14 +27,19 @@ export type Integration = {
   docsUrl: string;
   /** Square mark rather than a wordmark (shown larger in the detail hero). */
   square?: boolean;
+  /** Max logo height in the detail hero, for files with built-in transparent padding. */
+  heroMaxH?: string;
 };
 
 export const INTEGRATIONS: Integration[] = [
   { id: 'stripe', name: 'Stripe', category: 'payments', logo: stripeLogo, logoH: 'h-8', url: 'https://stripe.com', docsUrl: 'https://docs.stripe.com' },
-  { id: 'paypal', name: 'PayPal', category: 'payments', logo: paypalLogo, logoH: 'h-6', url: 'https://www.paypal.com', docsUrl: 'https://developer.paypal.com/docs/' },
+  { id: 'paypal', name: 'PayPal', category: 'payments', logo: paypalLogo, logoH: 'h-5', url: 'https://www.paypal.com', docsUrl: 'https://developer.paypal.com/docs/' },
   { id: 'gocardless', name: 'GoCardless', category: 'payments', logo: gocardlessLogo, logoH: 'h-[1.1rem]', url: 'https://gocardless.com', docsUrl: 'https://developer.gocardless.com' },
   { id: 'micropayment', name: 'Micropayment', category: 'payments', logo: micropaymentLogo, logoH: 'h-8', url: 'https://www.micropayment.de', docsUrl: 'https://www.micropayment.de' },
   { id: 'mollie', name: 'Mollie', category: 'payments', logo: mollieLogo, logoH: 'h-6', url: 'https://www.mollie.com', docsUrl: 'https://docs.mollie.com' },
+  { id: 'payrexx', name: 'Payrexx', category: 'payments', logo: payrexxLogo, logoH: 'h-6', url: 'https://www.payrexx.com', docsUrl: 'https://developers.payrexx.com' },
+  // The supplied Razorpay file has even transparent padding around the mark, hence the taller box.
+  { id: 'razorpay', name: 'Razorpay', category: 'payments', logo: razorpayLogo, logoH: 'h-16', heroMaxH: 'max-h-24', url: 'https://razorpay.com', docsUrl: 'https://razorpay.com/docs/' },
   { id: 'brevo', name: 'Brevo', category: 'email', logo: brevoLogo, logoH: 'h-7', url: 'https://www.brevo.com', docsUrl: 'https://developers.brevo.com' },
   { id: 'mailchimp', name: 'Mailchimp', category: 'email', logo: mailchimpLogo, logoH: 'h-10', square: true, url: 'https://mailchimp.com', docsUrl: 'https://mailchimp.com/developer/' },
 ];

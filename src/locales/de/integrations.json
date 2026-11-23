@@ -28,6 +28,8 @@
     "gocardless": "Bankzahlungen per Lastschrift – gut geeignet für regelmäßige Beiträge.",
     "micropayment": "Deutscher Zahlungs­anbieter mit Zahlungsarten wie Lastschrift und Kartenzahlung.",
     "mollie": "Europäischer Zahlungs­anbieter für Karten und lokale Zahlungsarten wie iDEAL und Bancontact.",
+    "payrexx": "Schweizer Zahlungs­anbieter mit Zahlungsarten wie TWINT, PostFinance und Kartenzahlung.",
+    "razorpay": "Zahlungs-Gateway aus Indien für Karten, UPI, Netbanking und Wallets.",
     "brevo": "E-Mail-Kampagnen und Newsletter. Früher bekannt als Sendinblue.",
     "mailchimp": "E-Mail-Marketing für Newsletter und regelmäßige Updates an Ihre Zielgruppe."
   },
@@ -287,6 +289,69 @@
         "Ein Mollie-Konto für Ihre Organisation",
         "Bei Mollie verifizierte Organisationsdaten",
         "Die gewünschten Zahlungsarten im Mollie-Dashboard aktiviert"
+      ]
+    },
+    "payrexx": {
+      "tagline": "Bieten Sie Spender:innen in der Schweiz vertraute Zahlungsarten wie TWINT und PostFinance über Payrexx an.",
+      "about": [
+        "Payrexx ist ein Zahlungs­dienstleister mit Fokus auf die Schweiz. Er bietet Zahlungsarten, die viele Schweizer Spender:innen bereits nutzen, etwa TWINT und PostFinance, sowie Karten von Visa, Mastercard und American Express.",
+        "Mit Donorfit verbunden, wickelt Payrexx die Zahlungen ab, die Spender:innen über Ihre Formulare leisten. Donorfit erfasst jeden Beitrag."
+      ],
+      "offered": [
+        "TWINT",
+        "PostFinance",
+        "Visa, Mastercard, American Express"
+      ],
+      "benefits": [
+        {
+          "title": "Schweizer Zahlungsarten",
+          "body": "TWINT und PostFinance gehören für viele Spender:innen in der Schweiz zum Alltag."
+        },
+        {
+          "title": "Viele Zahlungsarten, ein Konto",
+          "body": "Die angebotenen Zahlungsarten verwalten Sie gemeinsam in einem Payrexx-Konto."
+        },
+        {
+          "title": "Auszahlung in CHF und EUR",
+          "body": "Payrexx zahlt je nach Kontoeinstellung in Schweizer Franken oder Euro aus."
+        }
+      ],
+      "needs": [
+        "Ein Payrexx-Konto für Ihre Organisation",
+        "Bei Payrexx verifizierte Organisationsdaten",
+        "Die gewünschten Zahlungsarten in Ihrem Payrexx-Konto aktiviert"
+      ]
+    },
+    "razorpay": {
+      "tagline": "Nehmen Sie Spenden über Razorpay an – mit in Indien verbreiteten Zahlungsarten wie UPI und Netbanking.",
+      "about": [
+        "Razorpay ist ein Zahlungs-Gateway mit Hauptsitz in Bengaluru, Indien, und vor allem in Indien tätig. Es bietet Zugang zu Zahlungsarten wie Kredit- und Debitkarten, UPI, Netbanking und Wallets.",
+        "Mit Donorfit verbunden, wickelt Razorpay die Zahlungen ab, die Spender:innen über Ihre Formulare leisten. Donorfit hält fest, wer wie viel für welchen Zweck gespendet hat."
+      ],
+      "offered": [
+        "Kredit- und Debitkarten",
+        "UPI",
+        "Netbanking",
+        "Wallets"
+      ],
+      "benefits": [
+        {
+          "title": "In Indien übliche Zahlungsarten",
+          "body": "UPI, Netbanking und Wallets gehören für viele Spender:innen in Indien zum Alltag."
+        },
+        {
+          "title": "Viele Zahlungsarten, ein Konto",
+          "body": "Karten, UPI, Netbanking und Wallets verwalten Sie gemeinsam in einem Razorpay-Konto."
+        },
+        {
+          "title": "Klare Übersicht",
+          "body": "Das Razorpay-Dashboard listet Ihre Zahlungen und Abrechnungen für Ihre eigene Kontrolle."
+        }
+      ],
+      "needs": [
+        "Ein Razorpay-Konto für Ihre Organisation",
+        "Bei Razorpay verifizierte Organisationsdaten",
+        "Administratorzugriff auf das Razorpay-Dashboard"
       ]
     },
     "brevo": {

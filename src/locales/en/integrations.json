@@ -28,6 +28,8 @@
     "gocardless": "Bank payments by direct debit, well suited to regular contributions.",
     "micropayment": "German payment provider offering methods such as direct debit and card payments.",
     "mollie": "European payment provider for cards and local methods such as iDEAL and Bancontact.",
+    "payrexx": "Swiss payment provider with methods such as TWINT, PostFinance and card payments.",
+    "razorpay": "Payment gateway from India for cards, UPI, netbanking and wallets.",
     "brevo": "Email campaigns and newsletters. Formerly known as Sendinblue.",
     "mailchimp": "Email marketing for newsletters and regular updates to your audience."
   },
@@ -287,6 +289,69 @@
         "A Mollie account for your organisation",
         "Your organisation's details verified with Mollie",
         "The payment methods you want to offer switched on in your Mollie dashboard"
+      ]
+    },
+    "payrexx": {
+      "tagline": "Offer donors in Switzerland familiar payment methods such as TWINT and PostFinance through Payrexx.",
+      "about": [
+        "Payrexx is a payment service provider focused on Switzerland. It offers payment methods many Swiss donors already use, such as TWINT and PostFinance, alongside cards from Visa, Mastercard and American Express.",
+        "Connected to Donorfit, Payrexx processes the payments donors make through your forms, and Donorfit records each contribution."
+      ],
+      "offered": [
+        "TWINT",
+        "PostFinance",
+        "Visa, Mastercard, American Express"
+      ],
+      "benefits": [
+        {
+          "title": "Swiss payment methods",
+          "body": "TWINT and PostFinance are everyday ways to pay for many donors in Switzerland."
+        },
+        {
+          "title": "Many methods, one account",
+          "body": "The payment methods you offer are managed together in a single Payrexx account."
+        },
+        {
+          "title": "Payouts in CHF and EUR",
+          "body": "Payrexx pays funds out in Swiss francs or euros, depending on your account settings."
+        }
+      ],
+      "needs": [
+        "A Payrexx account for your organisation",
+        "Your organisation's details verified with Payrexx",
+        "The payment methods you want to offer activated in your Payrexx account"
+      ]
+    },
+    "razorpay": {
+      "tagline": "Accept donations through Razorpay with payment methods widely used in India, such as UPI and netbanking.",
+      "about": [
+        "Razorpay is a payment gateway headquartered in Bengaluru, India, and primarily operates in India. It gives access to payment methods such as credit and debit cards, UPI, netbanking and wallets.",
+        "Connected to Donorfit, Razorpay processes the payments donors make through your forms, while Donorfit keeps track of who gave, how much and to which cause."
+      ],
+      "offered": [
+        "Credit and debit cards",
+        "UPI",
+        "Netbanking",
+        "Wallets"
+      ],
+      "benefits": [
+        {
+          "title": "Methods donors in India use",
+          "body": "UPI, netbanking and wallets are everyday ways to pay for many donors in India."
+        },
+        {
+          "title": "Many methods, one account",
+          "body": "Cards, UPI, netbanking and wallets are managed together in one Razorpay account."
+        },
+        {
+          "title": "A clear overview",
+          "body": "Razorpay's dashboard lists your payments and settlements for your own checks."
+        }
+      ],
+      "needs": [
+        "A Razorpay account for your organisation",
+        "Your organisation's details verified with Razorpay",
+        "Administrator access to the Razorpay dashboard"
       ]
     },
     "brevo": {

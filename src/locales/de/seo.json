@@ -120,6 +120,14 @@
       "title": "Mollie-Integration | Donorfit",
       "description": "Bieten Sie Ihren Unterstützer:innen Kartenzahlungen und beliebte europäische Zahlungsarten wie iDEAL und Bancontact über die Mollie-Integration an."
     },
+    "/integrations/payrexx": {
+      "title": "Payrexx-Integration | Donorfit",
+      "description": "Bieten Sie Ihren Unterstützer:innen Schweizer Zahlungsarten wie TWINT und PostFinance über die Payrexx-Integration in Donorfit an."
+    },
+    "/integrations/razorpay": {
+      "title": "Razorpay-Integration | Donorfit",
+      "description": "Nehmen Sie Spenden per Karte, UPI, Netbanking und Wallets über die Razorpay-Integration in Donorfit an."
+    },
     "/integrations/brevo": {
       "title": "Brevo-Integration | Donorfit",
       "description": "Erreichen Sie Spender:innen und Mitglieder mit Newslettern und E-Mail-Kampagnen über Brevo."

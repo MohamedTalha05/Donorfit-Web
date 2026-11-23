@@ -24,40 +24,54 @@ function scrollToId(id: string) {
 function LogoChip({ p, small = false }: { p: Provider; small?: boolean }) {
   return (
     <div className={`flex items-center justify-center rounded-2xl bg-white shadow-[0_10px_30px_-12px_rgb(0_0_0/0.45)] ${small ? 'h-14 px-3' : 'h-16 px-4'}`}>
-      <img src={p.logo} alt="" className={`${p.logoH} w-auto max-w-full object-contain`} draggable={false} />
+      <img src={p.logo} alt="" className={`${p.logoH} max-h-full w-auto max-w-full object-contain`} draggable={false} />
     </div>
   );
+}
+
+/** Payment chips wrap 4 per row from `sm` (3 on phones); the last row is centred. */
+const PAY_COLS = 4;
+const CHIP_GAP = 12; // gap-3, in px ≈ viewBox units (the figure is max 512px wide, viewBox 480)
+
+/** Horizontal centres (in the 480-wide viewBox) of the chips in the last payment row. */
+function lastRowCentres(count: number) {
+  const inLast = count % PAY_COLS || PAY_COLS;
+  const w = (480 - CHIP_GAP * (PAY_COLS - 1)) / PAY_COLS;
+  const rowW = inLast * w + (inLast - 1) * CHIP_GAP;
+  const start = (480 - rowW) / 2;
+  return Array.from({ length: inLast }, (_, i) => start + i * (w + CHIP_GAP) + w / 2);
 }
 
 function Switchboard() {
   const t = useT('integrations');
   return (
     <figure aria-hidden="true" className="relative mx-auto w-full max-w-lg">
-      {/* connector lines (desktop) */}
-      <svg viewBox="0 0 480 420" className="absolute inset-0 hidden h-full w-full sm:block" preserveAspectRatio="none">
-        <g fill="none" stroke="currentColor" strokeWidth="1.5" className="text-brand-400/60">
-          {[48, 144, 240, 336, 432].map((x) => (
-            <path key={x} d={`M${x} 118 C ${x} 170, 240 150, 240 196`} />
-          ))}
-          {[160, 320].map((x) => (
-            <path key={x} d={`M${x} 312 C ${x} 270, 240 280, 240 252`} />
-          ))}
-        </g>
-        <circle cx="240" cy="224" r="64" fill="none" stroke="currentColor" strokeDasharray="2 6" className="text-white/25" />
-      </svg>
-
       <div className="relative">
         <div className="mb-3 flex items-center gap-2 text-sm font-semibold text-white/70">
           <CreditCard className="h-4 w-4 text-brand-300" /> {t('hero.hubPayments')}
         </div>
-        <div className="grid grid-cols-3 gap-3 sm:grid-cols-5">
+        <div className="flex flex-wrap justify-center gap-3">
           {PAYMENTS.map((p) => (
-            <LogoChip key={p.id} p={p} small />
+            <div key={p.id} className="w-[calc((100%-1.5rem)/3)] sm:w-[calc((100%-2.25rem)/4)]">
+              <LogoChip p={p} small />
+            </div>
           ))}
         </div>
 
-        <div className="my-8 flex justify-center sm:my-14">
-          <div className="flex h-24 w-24 items-center justify-center rounded-[1.75rem] bg-white shadow-[0_24px_60px_-18px_rgb(0_160_160/0.7)] ring-4 ring-brand-500/30">
+        <div className="relative flex justify-center py-8 sm:py-14">
+          {/* connector lines (desktop): last payment row → hub → email row */}
+          <svg viewBox="0 0 480 208" className="absolute inset-0 hidden h-full w-full sm:block" preserveAspectRatio="none">
+            <g fill="none" stroke="currentColor" strokeWidth="1.5" vectorEffect="non-scaling-stroke" className="text-brand-400/60">
+              {lastRowCentres(PAYMENTS.length).map((x) => (
+                <path key={x} d={`M${x} 0 C ${x} 36, 240 24, 240 60`} vectorEffect="non-scaling-stroke" />
+              ))}
+              {[160, 320].map((x) => (
+                <path key={x} d={`M${x} 208 C ${x} 172, 240 184, 240 148`} vectorEffect="non-scaling-stroke" />
+              ))}
+            </g>
+            <ellipse cx="240" cy="104" rx="64" ry="64" fill="none" stroke="currentColor" strokeDasharray="2 6" vectorEffect="non-scaling-stroke" className="text-white/25" />
+          </svg>
+          <div className="relative flex h-24 w-24 items-center justify-center rounded-[1.75rem] bg-white shadow-[0_24px_60px_-18px_rgb(0_160_160/0.7)] ring-4 ring-brand-500/30">
             <BrandLogo variant="icon" className="h-11" alt="" />
           </div>
         </div>

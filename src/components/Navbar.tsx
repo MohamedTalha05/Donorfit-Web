@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect, useCallback, useId } from 'react';
 import { useModal } from '../context/ModalContext.tsx';
 import BrandLogo from './BrandLogo.tsx';
 import { isHiddenProduct } from '../data/productPages.ts';
-import { APP_LOGIN_URL, APP_SIGNUP_URL, NEW_TAB } from '../data/links.ts';
+import { APP_LOGIN_URL, APP_SIGNUP_URL, DOCS_URL, NEW_TAB, VIDEOS_URL } from '../data/links.ts';
 import { SOLUTION_ICONS, SOLUTION_ORDER, solutionRoute } from '../data/solutions.ts';
 import { useT, useTx, type Lang } from '../i18n/index.tsx';
 import {
@@ -19,6 +19,8 @@ import {
   CirclePlay,
   BookOpenText,
   ArrowRight,
+  CalendarCheck,
+  ArrowUpRight,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -49,9 +51,12 @@ const PRODUCT_NAV = [
 
 const RESOURCE_NAV = [
   { key: 'blog', icon: Newspaper, href: '/blog' },
-  { key: 'videos', icon: CirclePlay, href: null },
-  { key: 'docs', icon: BookOpenText, href: null },
+  { key: 'videos', icon: CirclePlay, href: VIDEOS_URL },
+  { key: 'docs', icon: BookOpenText, href: DOCS_URL },
 ] as const;
+
+/** Absolute URLs leave the site and open in a new tab; everything else is an in-app route. */
+const isExternal = (href: string) => /^https?:\/\//.test(href);
 
 /** Integrations page route. */
 const INTEGRATIONS = { path: '/integrations' };
@@ -264,39 +269,50 @@ export default function Navbar() {
 
   /* ---------- shared render helpers ---------- */
 
+  /** `compact` = mobile drawer; otherwise the roomier desktop mega-menu item. */
   const renderDropdownItem = (item: NavItem, compact = false) => {
     const Icon = item.icon;
     const active = item.href !== null && currentRoute === item.href;
     const inner = (
       <>
         <span
-          className={`flex shrink-0 items-center justify-center rounded-lg ring-1 transition-colors ${
-            compact ? 'h-8 w-8' : 'h-9 w-9'
+          className={`flex shrink-0 items-center justify-center ring-1 transition-colors duration-200 motion-reduce:transition-none ${
+            compact ? 'h-8 w-8 rounded-lg' : 'h-10 w-10 rounded-xl'
           } ${
             item.href
-              ? 'bg-emerald-50 text-emerald-700 ring-emerald-100 group-hover:bg-emerald-600 group-hover:text-white group-hover:ring-emerald-600 group-focus-visible:bg-emerald-600 group-focus-visible:text-white'
+              ? 'bg-brand-50 text-brand-700 ring-brand-100 group-hover:bg-brand-600 group-hover:text-white group-hover:ring-brand-600 group-focus-visible:bg-brand-600 group-focus-visible:text-white'
               : 'bg-neutral-50 text-neutral-400 ring-neutral-200'
           }`}
         >
-          <Icon className="h-4.5 w-4.5" aria-hidden="true" />
+          <Icon className={compact ? 'h-4.5 w-4.5' : 'h-5 w-5'} aria-hidden="true" />
         </span>
-        <span className="min-w-0">
+        <span className="min-w-0 pt-px">
           <span
-            className={`flex items-center text-sm font-semibold ${
-              item.href ? 'text-neutral-900 group-hover:text-emerald-700' : 'text-neutral-500'
-            } ${active ? 'text-emerald-700' : ''}`}
+            className={`flex flex-wrap items-center font-semibold leading-snug ${compact ? 'text-sm' : 'text-[15px]'} ${
+              item.href ? 'text-navy-950 group-hover:text-brand-700' : 'text-neutral-500'
+            } ${active ? 'text-brand-700' : ''}`}
           >
             {item.label}
+            {item.href && isExternal(item.href) && (
+              <>
+                <ArrowUpRight className="ml-1 h-3.5 w-3.5 shrink-0 text-neutral-400 group-hover:text-brand-700" aria-hidden="true" />
+                <span className="sr-only"> {t('newTab')}</span>
+              </>
+            )}
             {!item.href && <SoonBadge />}
           </span>
-          <span className={`mt-0.5 block text-xs leading-snug ${item.href ? 'text-neutral-500' : 'text-neutral-400'}`}>
+          <span
+            className={`block leading-snug ${compact ? 'mt-0.5 text-xs' : 'mt-1 text-sm'} ${item.href ? 'text-neutral-600' : 'text-neutral-400'}`}
+          >
             {item.description}
           </span>
         </span>
       </>
     );
 
-    const base = 'group flex w-full items-start gap-3 rounded-xl p-2.5 text-left transition-colors';
+    const base = `group flex w-full items-start text-left transition-colors duration-200 motion-reduce:transition-none ${
+      compact ? 'gap-3 rounded-xl p-2.5' : 'gap-3.5 rounded-2xl p-3'
+    }`;
 
     if (!item.href) {
       return (
@@ -306,6 +322,21 @@ export default function Navbar() {
       );
     }
     const href = item.href;
+    if (isExternal(href)) {
+      return (
+        <a
+          href={href}
+          {...NEW_TAB}
+          onClick={() => {
+            setOpenMenu(null);
+            setMobileMenuOpen(false);
+          }}
+          className={`${base} hover:bg-soft ${focusRing}`}
+        >
+          {inner}
+        </a>
+      );
+    }
     return (
       <a
         href={localize(href)}
@@ -315,7 +346,7 @@ export default function Navbar() {
           e.preventDefault();
           go(href);
         }}
-        className={`${base} hover:bg-neutral-50 ${active ? 'bg-emerald-50/60' : ''} ${focusRing}`}
+        className={`${base} hover:bg-soft ${active ? 'bg-brand-50/60' : ''} ${focusRing}`}
       >
         {inner}
       </a>
@@ -327,18 +358,67 @@ export default function Navbar() {
       openMenu === id || active ? 'text-brand-700' : ''
     } ${openMenu === id ? 'bg-brand-50' : ''}`;
 
+  /**
+   * Mega-menu panel: spans the header's content width (positioned against the sticky <header>),
+   * so it never overflows the viewport. The trigger group fills the full header height, so the
+   * pointer moves from trigger to panel without leaving the group.
+   */
   const panelClass = (id: MenuId) =>
-    `absolute left-0 top-full z-40 pt-2.5 origin-top transition duration-200 ease-out motion-reduce:transition-none ${
+    `absolute inset-x-0 top-full z-40 origin-top transition duration-200 ease-out motion-reduce:transition-none ${
       openMenu === id
-        ? 'visible translate-y-0 scale-100 opacity-100'
-        : 'invisible pointer-events-none -translate-y-1 scale-[0.98] opacity-0'
+        ? 'visible translate-y-0 opacity-100'
+        : 'invisible pointer-events-none -translate-y-1.5 opacity-0'
     }`;
+
+  const renderMegaPanel = ({
+    eyebrow,
+    items,
+    aside,
+  }: {
+    eyebrow: string;
+    items: NavItem[];
+    aside?: { text: string };
+  }) => (
+    <div className="mx-auto max-w-7xl px-4 pt-2 sm:px-6 lg:px-8">
+      <div className="max-h-[calc(100dvh-6rem)] overflow-y-auto overscroll-contain rounded-[1.75rem] border border-neutral-200/80 bg-white shadow-[0_32px_70px_-28px_rgb(0_24_64/0.35)]">
+        <div className={`grid ${aside ? 'lg:grid-cols-[minmax(0,1fr)_17rem] xl:grid-cols-[minmax(0,1fr)_19rem]' : ''}`}>
+          <div className="px-7 py-8 xl:px-10 xl:py-9">
+            <p className="text-xs font-semibold uppercase tracking-[0.08em] text-neutral-500">{eyebrow}</p>
+            <ul className={`-mx-3 mt-4 grid gap-x-4 gap-y-1.5 ${items.length > 4 ? 'grid-cols-2 xl:grid-cols-3' : 'grid-cols-3'}`}>
+              {items.map((item) => (
+                <li key={item.label}>{renderDropdownItem(item)}</li>
+              ))}
+            </ul>
+          </div>
+          {aside && (
+            <div className="flex flex-col justify-center border-l border-neutral-200/80 bg-soft/70 px-7 py-8 xl:px-9">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-navy-950 text-brand-300">
+                <CalendarCheck className="h-5 w-5" aria-hidden="true" />
+              </span>
+              <p className="mt-4 text-[17px] font-bold leading-snug text-navy-950 [text-wrap:balance]">{aside.text}</p>
+              <button
+                type="button"
+                onClick={() => {
+                  setOpenMenu(null);
+                  openBookDemo();
+                }}
+                className={`group/cta mt-5 inline-flex w-fit cursor-pointer items-center gap-1.5 rounded-xl bg-white px-4 py-2.5 text-sm font-semibold text-brand-700 ring-1 ring-brand-200 transition-colors hover:bg-brand-50 hover:text-brand-800 ${focusRing}`}
+              >
+                {t('bookDemoLink')}
+                <ArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-0.5 motion-reduce:transition-none" aria-hidden="true" />
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
 
   const renderDesktopDropdown = (id: MenuId, label: string, items: NavItem[], panel: React.ReactNode) => {
     const panelId = `${uid}-${id}-panel`;
     return (
       <div
-        className="relative"
+        className="flex items-center self-stretch"
         onPointerEnter={handlePointerEnter(id)}
         onPointerLeave={handlePointerLeave}
         onBlur={handleGroupBlur}
@@ -398,58 +478,20 @@ export default function Navbar() {
           <nav
             ref={navRef}
             aria-label={t('mainNav')}
-            className="hidden items-center gap-1 text-sm font-medium text-navy-950 lg:flex xl:gap-2"
+            className="hidden items-center gap-1 self-stretch text-sm font-medium text-navy-950 lg:flex xl:gap-2"
           >
             {renderDesktopDropdown(
               'products',
               t('products'),
               PRODUCT_ITEMS,
-              <div className="w-[34rem] overflow-hidden rounded-2xl border border-neutral-200/90 bg-white shadow-xl shadow-neutral-900/10 ring-1 ring-black/[0.02]">
-                <ul className="grid grid-cols-2 gap-1 p-3">
-                  {PRODUCT_ITEMS.map((item) => (
-                    <li key={item.label}>{renderDropdownItem(item)}</li>
-                  ))}
-                </ul>
-                <div className="flex items-center justify-between gap-4 border-t border-neutral-100 bg-neutral-50/80 px-5 py-3 text-xs">
-                  <span className="text-neutral-500">{t('notSure')}</span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setOpenMenu(null);
-                      openBookDemo();
-                    }}
-                    className={`inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-md font-semibold text-emerald-700 hover:text-emerald-800 ${focusRing}`}
-                  >
-                    {t('bookDemoLink')} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </button>
-                </div>
-              </div>,
+              renderMegaPanel({ eyebrow: t('products'), items: PRODUCT_ITEMS, aside: { text: t('notSure') } }),
             )}
 
             {renderDesktopDropdown(
               'solutions',
               t('solutions'),
               SOLUTION_ITEMS,
-              <div className="w-[34rem] overflow-hidden rounded-2xl border border-neutral-200/90 bg-white shadow-xl shadow-neutral-900/10 ring-1 ring-black/[0.02]">
-                <ul className="grid grid-cols-2 gap-1 p-3">
-                  {SOLUTION_ITEMS.map((item) => (
-                    <li key={item.label}>{renderDropdownItem(item)}</li>
-                  ))}
-                </ul>
-                <div className="flex items-center justify-between gap-4 border-t border-neutral-100 bg-neutral-50/80 px-5 py-3 text-xs">
-                  <span className="text-neutral-500">{t('notSureSolution')}</span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setOpenMenu(null);
-                      openBookDemo();
-                    }}
-                    className={`inline-flex shrink-0 cursor-pointer items-center gap-1 rounded-md font-semibold text-emerald-700 hover:text-emerald-800 ${focusRing}`}
-                  >
-                    {t('bookDemoLink')} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                  </button>
-                </div>
-              </div>,
+              renderMegaPanel({ eyebrow: t('solutions'), items: SOLUTION_ITEMS, aside: { text: t('notSureSolution') } }),
             )}
 
             <a
@@ -471,13 +513,7 @@ export default function Navbar() {
               'resources',
               t('resources'),
               RESOURCE_ITEMS,
-              <div className="w-80 rounded-2xl border border-neutral-200/90 bg-white p-2.5 shadow-xl shadow-neutral-900/10 ring-1 ring-black/[0.02]">
-                <ul className="space-y-0.5">
-                  {RESOURCE_ITEMS.map((item) => (
-                    <li key={item.label}>{renderDropdownItem(item, true)}</li>
-                  ))}
-                </ul>
-              </div>,
+              renderMegaPanel({ eyebrow: t('resources'), items: RESOURCE_ITEMS }),
             )}
 
             {PRICING_HREF ? (

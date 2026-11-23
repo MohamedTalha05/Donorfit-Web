@@ -106,7 +106,7 @@ export default function IntegrationDetailPage({ id }: { id: string }) {
             {/* Provider + Donorfit pairing */}
             <div className="relative mx-auto flex w-full max-w-md items-center justify-center">
               <div className="flex h-40 w-56 items-center justify-center rounded-[2rem] bg-white px-8 shadow-[0_30px_70px_-25px_rgb(0_0_0/0.6)] sm:h-48 sm:w-64">
-                <img src={integration.logo} alt={t('logoAlt', v)} className={`h-auto w-full object-contain ${integration.square ? "max-h-24" : "max-h-14"}`} />
+                <img src={integration.logo} alt={t('logoAlt', v)} className={`h-auto w-full object-contain ${integration.heroMaxH ?? (integration.square ? "max-h-24" : "max-h-14")}`} />
               </div>
               <div aria-hidden="true" className="relative -ml-6 flex items-center">
                 <span className="h-px w-10 border-t-2 border-dashed border-brand-300/70 sm:w-14" />

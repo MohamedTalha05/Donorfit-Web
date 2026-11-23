@@ -4,9 +4,10 @@ import awsLogo from '../assets/partners/aws.svg';
 import stripeLogo from '../assets/integrations/stripe.svg';
 import gocardlessLogo from '../assets/integrations/gocardless.svg';
 import mollieLogo from '../assets/integrations/mollie.png';
-import paypalLogo from '../assets/integrations/paypal.svg';
+import paypalLogo from '../assets/integrations/paypal.png';
 import micropaymentLogo from '../assets/integrations/micropayment.svg';
-import payrexxLogo from '../assets/integrations/payrexx.svg';
+import payrexxLogo from '../assets/integrations/payrexx.png';
+import razorpayLogo from '../assets/integrations/razorpay.png';
 
 /**
  * Partner logos shown across the site (Home, Partners, Payment Gateways, product pages).
@@ -45,7 +46,9 @@ export const PAYMENT_PARTNERS: PartnerLogo[] = [
   { id: 'stripe', name: 'Stripe', logo: stripeLogo, url: 'https://stripe.com', w: 360, h: 150, displayH: 1.9 },
   { id: 'gocardless', name: 'GoCardless', logo: gocardlessLogo, url: 'https://gocardless.com', w: 1000, h: 149, displayH: 1.05 },
   { id: 'mollie', name: 'Mollie', logo: mollieLogo, url: 'https://www.mollie.com', w: 1600, h: 472, displayH: 1.45 },
-  { id: 'paypal', name: 'PayPal', logo: paypalLogo, url: 'https://www.paypal.com', w: 1310, h: 440, displayH: 1.45 },
+  { id: 'paypal', name: 'PayPal', logo: paypalLogo, url: 'https://www.paypal.com', w: 2560, h: 681, displayH: 1.4 },
   { id: 'micropayment', name: 'Micropayment', logo: micropaymentLogo, url: 'https://www.micropayment.de', w: 802, h: 234, displayH: 2.2 },
-  { id: 'payrexx', name: 'Payrexx', logo: payrexxLogo, url: 'https://www.payrexx.com', w: 103, h: 23, displayH: 1.2 },
+  { id: 'payrexx', name: 'Payrexx', logo: payrexxLogo, url: 'https://www.payrexx.com', w: 450, h: 100, displayH: 1.2 },
+  // The supplied Razorpay file has even transparent padding around the mark, so its box is taller than the visible logo.
+  { id: 'razorpay', name: 'Razorpay', logo: razorpayLogo, url: 'https://razorpay.com', w: 270, h: 148, displayH: 3.6 },
 ];

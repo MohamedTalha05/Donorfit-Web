@@ -214,8 +214,6 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-400">
           <div>{t('bottom.rights', { year: new Date().getFullYear() })}</div>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs">
-            <span>{t('bottom.focus')}</span>
-            <span aria-hidden="true">·</span>
             <span>{t('bottom.hq')}</span>
           </div>
         </div>

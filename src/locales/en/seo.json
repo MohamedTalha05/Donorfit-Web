@@ -120,6 +120,14 @@
       "title": "Mollie Integration | Donorfit",
       "description": "Offer card payments and popular European payment methods such as iDEAL and Bancontact to your supporters through the Mollie integration in Donorfit."
     },
+    "/integrations/payrexx": {
+      "title": "Payrexx Integration | Donorfit",
+      "description": "Offer Swiss payment methods such as TWINT and PostFinance to your supporters through the Payrexx integration in Donorfit."
+    },
+    "/integrations/razorpay": {
+      "title": "Razorpay Integration | Donorfit",
+      "description": "Accept donations with cards, UPI, netbanking and wallets through the Razorpay integration in Donorfit."
+    },
     "/integrations/brevo": {
       "title": "Brevo Integration | Donorfit",
       "description": "Reach donors and members with newsletters and email campaigns sent through Brevo."

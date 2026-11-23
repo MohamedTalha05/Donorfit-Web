@@ -137,7 +137,7 @@ function LogoMarquee({ items }: { items: PartnerLogo[] }) {
         </div>
       </div>
       {/* Reduced motion: a static grid instead of the carousel */}
-      <ul className="hidden grid-cols-2 gap-3 motion-reduce:grid sm:grid-cols-3 lg:grid-cols-6">
+      <ul className="hidden grid-cols-2 gap-3 motion-reduce:grid sm:grid-cols-4">
         {items.map((p) => (
           <li key={p.id}>
             <LogoTile p={p} />
@@ -227,7 +227,7 @@ export function PaymentPartners({ id, variant, showLink = true, className = '' }
               </HomeLink>
             )}
           </div>
-          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-6">
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4 xl:grid-cols-7">
             {PAYMENT_PARTNERS.map((p, i) => {
               const e = enter(entered, i);
               return (
@@ -262,7 +262,7 @@ export function PaymentPartners({ id, variant, showLink = true, className = '' }
         {(() => {
           const e = enter(entered, PAYMENT_PARTNERS.length);
           return (
-            <div className={`col-span-2 sm:col-span-3 lg:col-span-2 ${e.className}`} style={e.style}>
+            <div className={`col-span-2 lg:col-span-1 ${e.className}`} style={e.style}>
               <MoreWaysTile showLink={showLink} />
             </div>
           );
