@@ -3,7 +3,7 @@ import { useModal } from '../context/ModalContext.tsx';
 import { productByRoute, isHiddenRoute } from '../data/productPages.ts';
 import { useT } from '../i18n/index.tsx';
 import BrandLogo from './BrandLogo.tsx';
-import { ArrowRight, ShieldCheck, Lock } from 'lucide-react';
+import { ArrowRight, Lock } from 'lucide-react';
 
 /** A link is either a footer label key ('links.x') or a product name ('common:products.x'). */
 type FooterLink = { route: string; key: string; product?: boolean };
@@ -126,10 +126,6 @@ export default function Footer() {
               <BrandLogo onDark className="h-8 sm:h-9" alt={t('homeAria')} />
             </NavLink>
             <p className="text-neutral-400 leading-relaxed">{t('tagline')}</p>
-            <div className="pt-2 flex items-center gap-2 text-xs text-neutral-400">
-              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>{t('hosting')}</span>
-            </div>
           </div>
 
           {/* Col 2: Product & Features */}
