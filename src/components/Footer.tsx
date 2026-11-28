@@ -12,7 +12,7 @@ const PRODUCT_LINKS: FooterLink[] = [
   { route: '/membership', key: 'membership', product: true },
   { route: '/sponsorship', key: 'sponsorship', product: true },
   { route: '/money-pool', key: 'money-pool', product: true },
-  { route: '/water-well', key: 'water-well', product: true },
+  { route: '/water-for-all', key: 'water-well', product: true },
   { route: '/qurbani', key: 'qurbani', product: true },
 ];
 const FEATURE_LINKS: FooterLink[] = [

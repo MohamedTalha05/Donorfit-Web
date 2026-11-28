@@ -44,7 +44,7 @@ export type ProductPageContent = ProductMeta & ProductPageText;
 export const PRODUCT_META: Record<ProductSlug, ProductMeta> = {
   membership: { slug: 'membership', route: '/membership', related: ['money-pool', 'sponsorship', 'school-management'] },
   sponsorship: { slug: 'sponsorship', route: '/sponsorship', related: ['school-management', 'membership', 'water-well'] },
-  'water-well': { slug: 'water-well', route: '/water-well', related: ['money-pool', 'qurbani', 'sponsorship'] },
+  'water-well': { slug: 'water-well', route: '/water-for-all', related: ['money-pool', 'qurbani', 'sponsorship'] },
   qurbani: { slug: 'qurbani', route: '/qurbani', related: ['water-well', 'money-pool', 'membership'] },
   'school-management': { slug: 'school-management', route: '/school-management', related: ['sponsorship', 'membership', 'money-pool'] },
   'money-pool': { slug: 'money-pool', route: '/money-pool', related: ['water-well', 'qurbani', 'membership'] },

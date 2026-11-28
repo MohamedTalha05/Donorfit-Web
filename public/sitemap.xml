@@ -73,22 +73,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://donorfit.com/money-pool" />
   </url>
   <url>
-    <loc>https://donorfit.com/water-well</loc>
+    <loc>https://donorfit.com/water-for-all</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/water-well" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://donorfit.com/de/water-well" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://donorfit.com/water-well" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/water-for-all" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://donorfit.com/de/water-for-all" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donorfit.com/water-for-all" />
   </url>
   <url>
-    <loc>https://donorfit.com/de/water-well</loc>
+    <loc>https://donorfit.com/de/water-for-all</loc>
     <lastmod>2026-11-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/water-well" />
-    <xhtml:link rel="alternate" hreflang="de" href="https://donorfit.com/de/water-well" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://donorfit.com/water-well" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/water-for-all" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://donorfit.com/de/water-for-all" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://donorfit.com/water-for-all" />
   </url>
   <url>
     <loc>https://donorfit.com/qurbani</loc>

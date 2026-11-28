@@ -61,7 +61,7 @@ function AppContent() {
     if (currentRoute === '/orphan-sponsorship') return <ProductPage slug="orphan-sponsorship" />;
     if (currentRoute === '/money-pool') return <MoneyPoolPage />;
     if (currentRoute === '/membership') return <MembershipPage />;
-    if (currentRoute === '/water-well') return <WaterWellPage />;
+    if (currentRoute === '/water-for-all') return <WaterWellPage />;
     if (currentRoute === '/qurbani') return <QurbaniPage />;
     // School Management is hidden until launch (see HIDDEN_PRODUCTS): its route shows the 404 page.
     if (currentRoute === '/school-management') return isHiddenProduct('school-management') ? <NotFoundPage /> : <SchoolManagementPage />;

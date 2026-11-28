@@ -15,4 +15,6 @@ export const LEGACY_ROUTE_REDIRECTS: Record<string, string> = {
   '/recurring-giving': '/recurring-management',
   // Donor Management page (2026-11-17): replaced by the Donor Portal page.
   '/donor-management': '/donor-portal',
+  // Water / Water Well product renamed to Water for All.
+  '/water-well': '/water-for-all',
 };

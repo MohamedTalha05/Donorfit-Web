@@ -5,6 +5,7 @@ export type PageRoute =
   | '/money-pool'
   | '/membership'
   | '/water-well'
+  | '/water-for-all'
   | '/qurbani'
   | '/school-management'
   | '/donations'

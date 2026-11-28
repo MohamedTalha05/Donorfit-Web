@@ -73,7 +73,7 @@ const blogTitle = (title) => (title.length + 16 <= 65 ? `${title} | Donorfit Blo
 
 /** Same precedence as src/components/SEOHead.tsx. */
 function metaFor(route, lang) {
-  const slug = route.slice(1);
+  const slug = route === '/water-for-all' ? 'water-well' : route.slice(1);
   const productSeo = products[lang]?.pages?.[slug]?.seo;
   if (productSeo?.title) return productSeo;
   const text = postFor(route)?.[lang];

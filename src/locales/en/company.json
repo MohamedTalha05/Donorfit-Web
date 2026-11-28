@@ -156,7 +156,7 @@
         "platform": "Platform Information",
         "membership": "Membership Management",
         "sponsorship": "Sponsorship Campaigns",
-        "waterwell": "Water Fundraising",
+        "waterwell": "Water for All Campaigns",
         "qurbani": "Qurbani Campaigns",
         "moneypool": "MoneyPool / Crowdfunding",
         "support": "Technical Support",
@@ -411,7 +411,7 @@
           "description": "Crowdfunding campaigns with a shared goal, live progress and contributor tracking."
         },
         "water": {
-          "name": "Water",
+          "name": "Water for All",
           "description": "Fundraising for water well projects, with a goal and progress updates for each well."
         }
       }

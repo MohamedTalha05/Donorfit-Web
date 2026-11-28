@@ -52,7 +52,7 @@ const ADD_ONS: AddOn[] = [
   { key: 'membership', icon: IdCard, href: '/membership' },
   { key: 'sponsorship', icon: HandHeart, href: '/sponsorship' },
   { key: 'moneypool', icon: PiggyBank, href: '/money-pool' },
-  { key: 'water', icon: Droplets, href: '/water-well' },
+  { key: 'water', icon: Droplets, href: '/water-for-all' },
   { key: 'qurbani', icon: Moon, href: '/qurbani' },
   { key: 'recurring', icon: Repeat, href: '/recurring-management' },
   { key: 'school', icon: GraduationCap, href: null, product: 'school-management' },

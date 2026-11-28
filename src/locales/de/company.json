@@ -156,7 +156,7 @@
         "platform": "Informationen zur Plattform",
         "membership": "Mitglieder­verwaltung",
         "sponsorship": "Patenschaftskampagnen",
-        "waterwell": "Fundraising für Brunnenprojekte",
+        "waterwell": "Water for All-Kampagnen",
         "qurbani": "Qurbani-Kampagnen",
         "moneypool": "MoneyPool / Crowdfunding",
         "support": "Technischer Support",
@@ -411,7 +411,7 @@
           "description": "Crowdfunding-Kampagnen mit gemeinsamem Ziel, Live-Fortschritt und Übersicht über alle Beiträge."
         },
         "water": {
-          "name": "Water",
+          "name": "Water for All",
           "description": "Fundraising für Brunnenprojekte, mit Spendenziel und Fortschritts­updates für jeden Brunnen."
         }
       }

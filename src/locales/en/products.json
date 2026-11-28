@@ -285,17 +285,17 @@
       }
     },
     "water-well": {
-      "name": "Water",
+      "name": "Water for All",
       "navDescription": "Fund and report on water well projects",
       "seo": {
-        "title": "Water: Fundraising Software for Water Well Projects | Donorfit",
+        "title": "Water for All: Fundraising Software for Water Well Projects | Donorfit",
         "description": "Create water well campaigns, collect donations, show fundraising targets and progress, and share project updates from survey to handover."
       },
       "headline": "Bring Clean Water Within Reach Through Digital Fundraising.",
       "subheadline": "Present each water well project, collect donations online and keep donors updated from the first survey to the day the village draws water.",
       "intro": {
         "title": "Turn every well into a project donors can follow",
-        "body": "Donorfit Water gives each well its own campaign: where it is, what it costs, how much has been raised and what stage the build has reached. Donors give with confidence because they can see exactly what their money is building."
+        "body": "Donorfit Water for All gives each well its own campaign: where it is, what it costs, how much has been raised and what stage the build has reached. Donors give with confidence because they can see exactly what their money is building."
       },
       "problems": [
         {
