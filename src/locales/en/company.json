@@ -361,7 +361,7 @@
         }
       ],
       "fundingTitle": "How is Donorfit funded?",
-      "fundingText": "Donors can choose to add a contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. Donorfit also offers optional paid add-on modules such as Membership, Sponsorship, MoneyPool, Water, Qurbani and Recurring Subscription. Your organisation pays no platform fee and no transaction fees.",
+      "fundingText": "Donors can choose to add a contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. Donorfit also offers optional paid add-on modules such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription. Your organisation pays no platform fee and no transaction fees.",
       "chips": [
         "0% platform fees",
         "0% transaction fees",
@@ -463,7 +463,7 @@
         },
         {
           "q": "How does Donorfit sustain this model?",
-          "a": "Donors can add an optional contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. It is never preselected, and declining it does not affect the donation. Donorfit also offers optional paid add-on modules, such as Membership, Sponsorship, MoneyPool, Water, Qurbani and Recurring Subscription."
+          "a": "Donors can add an optional contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. It is never preselected, and declining it does not affect the donation. Donorfit also offers optional paid add-on modules, such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription."
         },
         {
           "q": "Do donors have to pay the Donorfit contribution?",

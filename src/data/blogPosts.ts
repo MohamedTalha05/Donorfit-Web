@@ -508,7 +508,7 @@ Verwenden Sie jedes Mal dieselbe Struktur. So schreiben sich Updates schneller u
 
 ## Die Phasen des Projekts nutzen
 
-Viele Projekte durchlaufen natürliche Phasen. Ein Brunnen zum Beispiel geht von der Standortprüfung über die Bohrung und die Installation bis zur Übergabe. Jede Phase ist ein guter Anlass für ein Update. In Donorfit [Water for All](/water-for-all) hat jeder Brunnen eine eigene Kampagnenseite, auf der Sie Updates veröffentlichen können, während er diese Phasen durchläuft.
+Viele Projekte durchlaufen natürliche Phasen. Ein Brunnen zum Beispiel geht von der Standortprüfung über die Bohrung und die Installation bis zur Übergabe. Jede Phase ist ein guter Anlass für ein Update. In Donorfit [Wasser für alle](/water-for-all) hat jeder Brunnen eine eigene Kampagnenseite, auf der Sie Updates veröffentlichen können, während er diese Phasen durchläuft.
 
 ![Ehrenamtliche packen Lebensmittelpakete bei einer Gemeinschaftsveranstaltung](sections/campaign-food.jpg)
 

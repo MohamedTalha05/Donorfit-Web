@@ -156,7 +156,7 @@
         "platform": "Informationen zur Plattform",
         "membership": "Mitglieder­verwaltung",
         "sponsorship": "Patenschaftskampagnen",
-        "waterwell": "Water for All-Kampagnen",
+        "waterwell": "Wasser-für-alle-Kampagnen",
         "qurbani": "Qurbani-Kampagnen",
         "moneypool": "MoneyPool / Crowdfunding",
         "support": "Technischer Support",
@@ -361,7 +361,7 @@
         }
       ],
       "fundingTitle": "Wie finanziert sich Donorfit?",
-      "fundingText": "Spender:innen können beim Bezahlen einen Beitrag hinzufügen, berechnet als Prozentsatz ihrer Spende. Wer zustimmt, übernimmt damit die Plattformkosten und die Transaktionsgebühren des Zahlungsanbieters. Außerdem bietet Donorfit optionale, kostenpflichtige Zusatzmodule wie Membership, Sponsorship, MoneyPool, Water, Qurbani und Recurring Subscription. Ihre Organisation zahlt weder Plattform- noch Transaktionsgebühren.",
+      "fundingText": "Spender:innen können beim Bezahlen einen Beitrag hinzufügen, berechnet als Prozentsatz ihrer Spende. Wer zustimmt, übernimmt damit die Plattformkosten und die Transaktionsgebühren des Zahlungsanbieters. Außerdem bietet Donorfit optionale, kostenpflichtige Zusatzmodule wie Membership, Sponsorship, MoneyPool, Wasser für alle, Qurbani und Recurring Subscription. Ihre Organisation zahlt weder Plattform- noch Transaktionsgebühren.",
       "chips": [
         "0 % Plattformgebühren",
         "0 % Transaktionsgebühren",
@@ -411,7 +411,7 @@
           "description": "Crowdfunding-Kampagnen mit gemeinsamem Ziel, Live-Fortschritt und Übersicht über alle Beiträge."
         },
         "water": {
-          "name": "Water for All",
+          "name": "Wasser für alle",
           "description": "Fundraising für Brunnenprojekte, mit Spendenziel und Fortschritts­updates für jeden Brunnen."
         }
       }
@@ -463,7 +463,7 @@
         },
         {
           "q": "Wie finanziert sich Donorfit?",
-          "a": "Spender:innen können beim Bezahlen einen freiwilligen Beitrag hinzufügen, berechnet als Prozentsatz der Spende. Wer zustimmt, übernimmt damit die Plattformkosten und die Transaktionsgebühren des Zahlungsanbieters. Er ist nie vorausgewählt, und eine Ablehnung hat keinen Einfluss auf die Spende. Außerdem bietet Donorfit optionale, kostenpflichtige Zusatzmodule wie Membership, Sponsorship, MoneyPool, Water, Qurbani und Recurring Subscription."
+          "a": "Spender:innen können beim Bezahlen einen freiwilligen Beitrag hinzufügen, berechnet als Prozentsatz der Spende. Wer zustimmt, übernimmt damit die Plattformkosten und die Transaktionsgebühren des Zahlungsanbieters. Er ist nie vorausgewählt, und eine Ablehnung hat keinen Einfluss auf die Spende. Außerdem bietet Donorfit optionale, kostenpflichtige Zusatzmodule wie Membership, Sponsorship, MoneyPool, Wasser für alle, Qurbani und Recurring Subscription."
         },
         {
           "q": "Müssen Spender:innen den Donorfit-Beitrag zahlen?",

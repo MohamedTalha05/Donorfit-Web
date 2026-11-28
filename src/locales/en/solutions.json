@@ -102,7 +102,7 @@
             "title": "Report back with less effort",
             "text": "Share progress using the tools built into each product.",
             "points": [
-              "Stage-by-stage updates on Water projects",
+              "Stage-by-stage updates on Water for All projects",
               "Progress reports through the sponsor portal",
               "Receipts generated from predefined templates"
             ]
@@ -1273,7 +1273,7 @@
             "text": "Bring the project closer to the people funding it.",
             "points": [
               "Project pages with location, budget and photos",
-              "Stage-by-stage updates on Water projects",
+              "Stage-by-stage updates on Water for All projects",
               "Progress reports through the sponsor portal"
             ]
           },
@@ -1337,7 +1337,7 @@
         "items": [
           {
             "title": "Exploring fundraising options for a region",
-            "text": "An organisation plans water projects in a new region. Before launching, it talks to the Donorfit team about its payment provider and where its donors are, then sets up its first Water campaign.",
+            "text": "An organisation plans water projects in a new region. Before launching, it talks to the Donorfit team about its payment provider and where its donors are, then sets up its first Water for All campaign.",
             "slug": "water-well"
           },
           {
@@ -1370,7 +1370,7 @@
           },
           {
             "title": "Set up your projects",
-            "text": "Create Water, Qurbani, Sponsorship or MoneyPool campaigns for your work."
+            "text": "Create Water for All, Qurbani, Sponsorship or MoneyPool campaigns for your work."
           },
           {
             "title": "Share updates and follow progress",

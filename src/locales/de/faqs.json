@@ -50,7 +50,7 @@
     },
     {
       "question": "Wie funktioniert die Preisgestaltung von Donorfit?",
-      "answer": "Donorfit ist kostenlos nutzbar. Es gibt keine Plattformgebühr und keine Transaktionsgebühren für Ihre Organisation – sie erhält jede Spende in voller Höhe. Spender:innen können Donorfit beim Bezahlen mit einem freiwilligen Beitrag unterstützen. Optionale Zusatzmodule wie Membership, Sponsorship, MoneyPool, Water, Qurbani und Recurring Subscription werden separat erworben – Details finden Sie auf unserer Preisseite oder bei unserem Team.",
+      "answer": "Donorfit ist kostenlos nutzbar. Es gibt keine Plattformgebühr und keine Transaktionsgebühren für Ihre Organisation – sie erhält jede Spende in voller Höhe. Spender:innen können Donorfit beim Bezahlen mit einem freiwilligen Beitrag unterstützen. Optionale Zusatzmodule wie Membership, Sponsorship, MoneyPool, Wasser für alle, Qurbani und Recurring Subscription werden separat erworben – Details finden Sie auf unserer Preisseite oder bei unserem Team.",
       "category": "Preise",
       "categoryKey": "pricing"
     },
@@ -74,7 +74,7 @@
     },
     {
       "question": "Wie finanziert sich Donorfit?",
-      "answer": "Spender:innen können beim Bezahlen einen freiwilligen Beitrag hinzufügen, berechnet als Prozentsatz der Spende. Wer zustimmt, übernimmt damit die Plattformkosten und die Transaktionsgebühren des Zahlungsanbieters. Er ist nie vorausgewählt, und eine Ablehnung hat keinen Einfluss auf die Spende. Außerdem bietet Donorfit optionale, kostenpflichtige Zusatzmodule wie Membership, Sponsorship, MoneyPool, Water, Qurbani und Recurring Subscription.",
+      "answer": "Spender:innen können beim Bezahlen einen freiwilligen Beitrag hinzufügen, berechnet als Prozentsatz der Spende. Wer zustimmt, übernimmt damit die Plattformkosten und die Transaktionsgebühren des Zahlungsanbieters. Er ist nie vorausgewählt, und eine Ablehnung hat keinen Einfluss auf die Spende. Außerdem bietet Donorfit optionale, kostenpflichtige Zusatzmodule wie Membership, Sponsorship, MoneyPool, Wasser für alle, Qurbani und Recurring Subscription.",
       "category": "Preise",
       "categoryKey": "pricing"
     },

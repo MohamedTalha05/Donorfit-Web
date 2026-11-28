@@ -285,17 +285,17 @@
       }
     },
     "water-well": {
-      "name": "Water for All",
+      "name": "Wasser für alle",
       "navDescription": "Brunnenprojekte finanzieren und darüber berichten",
       "seo": {
-        "title": "Water for All: Fundraising-Software für Brunnenprojekte | Donorfit",
+        "title": "Wasser für alle: Fundraising-Software für Brunnenprojekte | Donorfit",
         "description": "Brunnen-Kampagnen erstellen, Spenden sammeln, Spendenziel und Fortschritt zeigen und Projekt-Updates teilen – von der Standortprüfung bis zur Übergabe."
       },
       "headline": "Sauberes Wasser in Reichweite – mit digitalem Fundraising.",
       "subheadline": "Stellen Sie jedes Brunnenprojekt vor, sammeln Sie Spenden online und halten Sie Spender:innen auf dem Laufenden – von der ersten Standortprüfung bis zu dem Tag, an dem das Dorf Wasser schöpft.",
       "intro": {
         "title": "Jeder Brunnen wird zum Projekt, das Spender:innen verfolgen können",
-        "body": "Donorfit Water for All gibt jedem Brunnen eine eigene Kampagne: wo er liegt, was er kostet, wie viel bereits gesammelt wurde und wie weit der Bau ist. Spender:innen spenden mit gutem Gefühl, weil sie genau sehen, was mit ihrem Geld entsteht."
+        "body": "Donorfit Wasser für alle gibt jedem Brunnen eine eigene Kampagne: wo er liegt, was er kostet, wie viel bereits gesammelt wurde und wie weit der Bau ist. Spender:innen spenden mit gutem Gefühl, weil sie genau sehen, was mit ihrem Geld entsteht."
       },
       "problems": [
         {
@@ -866,7 +866,7 @@
       "previewSub": "Eine Kampagnenseite, die das Projekt erklärt, das Ziel zeigt und jede Bauphase begleitet.",
       "stepsTitle": "Von der ersten Prüfung bis zum ersten Wasser",
       "benefitsTitle": "Vorteile für NGOs und Stiftungen",
-      "audiencesTitle": "Wer Water nutzt",
+      "audiencesTitle": "Wer Wasser für alle nutzt",
       "hero": {
         "project": "Dorfbrunnen",
         "of": "von {{amount}}",

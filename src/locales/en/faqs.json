@@ -50,7 +50,7 @@
     },
     {
       "question": "How does Donorfit pricing work?",
-      "answer": "Donorfit is free to use. There is no platform fee and there are no transaction fees for your organisation, so it receives the full amount of each donation. Donors can optionally support Donorfit with a contribution at checkout. Optional add-ons such as Membership, Sponsorship, MoneyPool, Water, Qurbani and Recurring Subscription are purchased separately – see our Pricing page or contact our team for details.",
+      "answer": "Donorfit is free to use. There is no platform fee and there are no transaction fees for your organisation, so it receives the full amount of each donation. Donors can optionally support Donorfit with a contribution at checkout. Optional add-ons such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription are purchased separately – see our Pricing page or contact our team for details.",
       "category": "Pricing",
       "categoryKey": "pricing"
     },
@@ -74,7 +74,7 @@
     },
     {
       "question": "How does Donorfit sustain this model?",
-      "answer": "Donors can add an optional contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. It is never preselected, and declining it does not affect the donation. Donorfit also offers optional paid add-on modules, such as Membership, Sponsorship, MoneyPool, Water, Qurbani and Recurring Subscription.",
+      "answer": "Donors can add an optional contribution at checkout, calculated as a percentage of their donation. If they accept, they pay the platform charges and payment gateway transaction fees. It is never preselected, and declining it does not affect the donation. Donorfit also offers optional paid add-on modules, such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription.",
       "category": "Pricing",
       "categoryKey": "pricing"
     },
