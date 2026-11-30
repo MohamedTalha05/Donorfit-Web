@@ -3,8 +3,13 @@ import { I18nProvider, LANG_STORAGE_KEY, localizePath, parsePath, type Lang } fr
 import { LEGACY_ROUTE_REDIRECTS } from '../data/redirects.ts';
 import { APP_SIGNUP_URL, DEMO_BOOKING_URL, openInNewTab } from '../data/links.ts';
 
-/** Map a retired URL ("/de/solutions/ngos") to its replacement in the same language; others pass through. */
+/**
+ * English has no URL prefix, so "/en" and "/en/…" are mapped to "/" and "/…" (the build also writes a
+ * static redirect page for /en). Retired URLs ("/de/solutions/ngos") map to their replacement in the
+ * same language. Everything else passes through, so unknown paths still show the 404 page.
+ */
 function redirectPath(pathname: string): string {
+  if (pathname === '/en' || pathname.startsWith('/en/')) pathname = pathname.slice(3) || '/';
   const { lang, path } = parsePath(pathname);
   const target = LEGACY_ROUTE_REDIRECTS[path.replace(/\/$/, '')];
   return target ? localizePath(target, lang) : pathname;

@@ -207,6 +207,34 @@ for (const [from, to] of Object.entries(LEGACY_ROUTE_REDIRECTS)) {
 }
 console.log(`prerender-routes: wrote ${redirects} redirect pages for retired URLs`);
 
+// English lives at "/" (no prefix), but visitors and links also try "/en". GitHub Pages cannot send a
+// 301/308, so /en and /en/ get the same canonical + meta-refresh redirect page pointing at the English
+// homepage, keeping query and hash. Deeper "/en/…" URLs are mapped by the router (ModalContext).
+{
+  const target = `${SITE}/`;
+  const html = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Donorfit</title>
+    <link rel="canonical" href="${target}" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0; url=${target}" />
+    <script>location.replace("/" + location.search + location.hash);</script>
+  </head>
+  <body>
+    <p><a href="${target}">${target}</a></p>
+  </body>
+</html>
+`;
+  const dir = path.join(dist, 'en');
+  if (fs.existsSync(path.join(dir, 'index.html'))) throw new Error('dist/en/index.html already exists; refusing to overwrite');
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), html); // serves /en/
+  fs.writeFileSync(`${dir}.html`, html); // serves /en
+  console.log('prerender-routes: wrote /en redirect to the English homepage');
+}
+
 // Unknown URLs: GitHub Pages serves 404.html (status 404) — the app renders its own not-found page.
 fs.writeFileSync(path.join(dist, '404.html'), shell.replace(/<title>[\s\S]*?<\/title>/, '<title>Page not found | Donorfit</title>'));
 console.log(`prerender-routes: wrote ${written} route shells (+404.html) to dist/, including ${BLOG_POSTS.length} blog articles`);
