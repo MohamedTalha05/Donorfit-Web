@@ -17,6 +17,7 @@
  *
  * Usage: runs automatically after `vite build` (see package.json "build").
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,6 +29,18 @@ const dist = path.join(root, 'dist');
 const SITE = 'https://donorfit.com';
 const LANGS = ['en', 'de'];
 const readJson = (p) => JSON.parse(fs.readFileSync(path.join(root, p), 'utf8'));
+
+// One identical inline script on every redirect page: it goes to the canonical URL's path and keeps query and
+// hash. Being identical, it is allowed by a single hash in the Content-Security-Policy (see docs/security-headers.md).
+const REDIRECT_SCRIPT = `<script>location.replace(new URL(document.querySelector('link[rel="canonical"]').href).pathname + location.search + location.hash);</script>`;
+{
+  // The CSP in deploy/security-headers.json allows this script by its hash. Fail the build if they drift apart,
+  // otherwise an enforced CSP would silently stop every redirect page from keeping query strings.
+  const body = REDIRECT_SCRIPT.replace(/^<script>|<\/script>$/g, '');
+  const hash = `'sha256-${crypto.createHash('sha256').update(body).digest('base64')}'`;
+  const { csp } = readJson('deploy/security-headers.json');
+  if (!csp.includes(hash)) throw new Error(`deploy/security-headers.json: CSP script-src must include ${hash} (redirect script changed)`);
+}
 
 const shell = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 
@@ -281,9 +294,6 @@ if (blogUrls.length) {
   fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap.replace('</urlset>', `${entries.join('\n')}\n</urlset>`));
 }
 
-// One identical inline script on every redirect page: it goes to the canonical URL's path and keeps query and
-// hash. Being identical, it is allowed by a single hash in the Content-Security-Policy (see docs/security-headers.md).
-const REDIRECT_SCRIPT = `<script>location.replace(new URL(document.querySelector('link[rel="canonical"]').href).pathname + location.search + location.hash);</script>`;
 
 // Retired URLs (src/data/redirects.ts): GitHub Pages cannot send 301s, so each old URL gets a tiny
 // page with a canonical link to the new URL, an instant meta refresh and a JS fallback. Search engines

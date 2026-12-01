@@ -1,0 +1,31 @@
+{
+  "$comment": "Security headers for https://donorfit.com, applied by the CDN/host in front of GitHub Pages (see docs/security-headers.md). This file is the single source: scripts/prerender-routes.mjs checks the CSP hash against the redirect script at build time, and scripts/check-security-headers.mjs verifies the live site against it. Stage values are applied one stage at a time.",
+  "headers": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  },
+  "csp": "default-src 'self'; script-src 'self' 'sha256-lww8HwosfJmEisbbGaHBQfArU8Z0Y0H+xKQrAvyrv70='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+  "stages": {
+    "1-monitor": {
+      "$comment": "Week 1: CSP reports only, short HSTS so a mistake can be undone within minutes.",
+      "cspHeader": "Content-Security-Policy-Report-Only",
+      "Strict-Transport-Security": "max-age=300"
+    },
+    "2-enforce": {
+      "$comment": "After a clean monitoring week: enforce CSP, HSTS for one day.",
+      "cspHeader": "Content-Security-Policy",
+      "Strict-Transport-Security": "max-age=86400"
+    },
+    "3-hsts-year": {
+      "$comment": "After a week on stage 2 without HTTPS problems.",
+      "cspHeader": "Content-Security-Policy",
+      "Strict-Transport-Security": "max-age=31536000"
+    },
+    "4-subdomains": {
+      "$comment": "Only after every donorfit.com subdomain in the DNS zone is confirmed to work over HTTPS (checklist in docs/security-headers.md).",
+      "cspHeader": "Content-Security-Policy",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+    }
+  }
+}
