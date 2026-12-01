@@ -179,7 +179,7 @@
       },
       {
         "question": "Which payment gateways support recurring payments?",
-        "answer": "On its Donorfit integration page, GoCardless explicitly lists one-off and recurring payments by direct debit. Stripe, PayPal, Mollie and Micropayment are also integrated, but recurring payments are not documented on their Donorfit integration pages, so please confirm availability for your account with our team."
+        "answer": "On its Donorfit integration page, GoCardless explicitly lists one-off and recurring payments by direct debit. Stripe, PayPal, Mollie, Micropayment, Payrexx and Razorpay are also integrated, but recurring payments are not documented on their Donorfit integration pages, so please confirm availability for your account with our team."
       },
       {
         "question": "Can members make recurring membership contributions?",

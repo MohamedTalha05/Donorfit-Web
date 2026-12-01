@@ -1,4 +1,25 @@
+# donorfit.com: the public Donorfit website. Every page here is public, so all crawlers may read it.
+# Accounts, donor data and the Donorfit app live on app.donorfit.com, a separate host with its own rules.
+
 User-agent: *
 Allow: /
+
+# Search engines and AI search assistants, listed so their access is explicit:
+# Google (Search, AI Overviews), Bing (Search, Microsoft Copilot), ChatGPT, Perplexity, Claude.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: DuckDuckBot
+User-agent: GPTBot
+User-agent: ClaudeBot
+Allow: /
+
+# Plain-text guide to the key pages for AI tools: https://donorfit.com/llms.txt
 
 Sitemap: https://donorfit.com/sitemap.xml

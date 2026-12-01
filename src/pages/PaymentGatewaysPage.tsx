@@ -44,6 +44,7 @@ import TestimonialSection from '../components/social/TestimonialSection.tsx';
 import ContentPhoto from '../components/ContentPhoto.tsx';
 import ZeroFeeHighlight from '../components/fees/ZeroFeeHighlight.tsx';
 import { PaymentPartners } from '../components/partners/PartnerLogos.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 /**
  * Payment methods and the providers that offer them. Source: the "offered" lists on the
  * provider integration pages (src/locales/<lang>/integrations.json → pages.<id>.offered).
@@ -154,6 +155,7 @@ export default function PaymentGatewaysPage() {
   const why = tx<{ title: string; text: string }[]>('why.items');
   const pricingPoints = tx<{ title: string; text: string }[]>('pricing.points');
   const faqs = tx<{ question: string; answer: string }[]>('faq.items');
+  registerFaqs(faqs);
 
   return (
     <div className="home-v2 overflow-x-clip bg-white">

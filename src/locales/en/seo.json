@@ -17,8 +17,8 @@
       "description": "Streamline member registration, dues collection, automated renewal notices, and member communications in one organized workspace."
     },
     "/donations": {
-      "title": "Modern Donation Technology Built for NGOs & Charities | Donorfit",
-      "description": "High-converting, branded donation pages with native SEPA, cards, Apple Pay, automated European tax receipts, and zero lock-in."
+      "title": "Online Donation Software for NGOs & Charities | Donorfit",
+      "description": "Collect one-off and recurring donations online: donation forms for your website, the payment gateway you choose and donor records in one place. 0% fees for organisations."
     },
     "/recurring-management": {
       "title": "Recurring Payment Management for Nonprofits | Donorfit",
@@ -86,46 +86,46 @@
     },
     "/faqs": {
       "title": "FAQs: Nonprofit Fundraising Platform & Payments | Donorfit",
-      "description": "Find answers to common questions about Donorfit implementation, SEPA Direct Debit, GDPR compliance, tax receipts, and pricing."
+      "description": "Answers about Donorfit: 0% fees for organisations, payment gateways such as Razorpay and Payrexx, recurring donations, GDPR, tax receipts and getting started."
     },
     "/pricing": {
-      "title": "Pricing – Free Fundraising Platform | Donorfit",
-      "description": "Donorfit is free for organisations: 0% platform fees and 0% transaction fees. Donors can optionally support Donorfit at checkout. See what is included and the optional add-ons."
+      "title": "Pricing: 0% Platform and Transaction Fees | Donorfit",
+      "description": "Donorfit is free for organisations: 0% platform fees and 0% transaction fees. Donors can optionally support Donorfit at checkout. Add-ons are optional."
     },
     "/integrations": {
-      "title": "Integrations: Stripe, PayPal, Mollie, Mailchimp | Donorfit",
-      "description": "Connect Donorfit with the payment providers Stripe, PayPal, GoCardless, Micropayment and Mollie, and with the email platforms Brevo and Mailchimp."
+      "title": "Integrations: Stripe, PayPal, Razorpay & More | Donorfit",
+      "description": "Connect Donorfit with the payment gateways Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay, and with the email platforms Brevo and Mailchimp."
     },
     "/payment-gateways": {
       "title": "Multiple Payment Gateways for Nonprofits & Charities | Donorfit",
-      "description": "Explore Donorfit payment gateway integrations: Stripe, PayPal, GoCardless, Mollie and Micropayment. Online donation payments for charities and nonprofits."
+      "description": "Donorfit integrates with seven payment gateways: Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay. Compare payment methods for online donations."
     },
     "/integrations/stripe": {
-      "title": "Stripe Integration | Donorfit",
+      "title": "Stripe Integration for Online Donations | Donorfit",
       "description": "Accept card and wallet payments on your Donorfit donation forms, processed by Stripe."
     },
     "/integrations/paypal": {
-      "title": "PayPal Integration | Donorfit",
+      "title": "PayPal Integration for Online Donations | Donorfit",
       "description": "Let donors give with their PayPal account on your Donorfit donation forms."
     },
     "/integrations/gocardless": {
-      "title": "GoCardless Integration | Donorfit",
+      "title": "GoCardless Integration for Direct Debit Donations | Donorfit",
       "description": "Collect one-off and recurring gifts, membership fees and sponsorships by SEPA or Bacs direct debit through the GoCardless integration in Donorfit."
     },
     "/integrations/micropayment": {
-      "title": "Micropayment Integration | Donorfit",
+      "title": "Micropayment Integration for Online Donations | Donorfit",
       "description": "Offer donors in Germany familiar payment methods through Micropayment."
     },
     "/integrations/mollie": {
-      "title": "Mollie Integration | Donorfit",
+      "title": "Mollie Integration for Online Donations | Donorfit",
       "description": "Offer card payments and popular European payment methods such as iDEAL and Bancontact to your supporters through the Mollie integration in Donorfit."
     },
     "/integrations/payrexx": {
-      "title": "Payrexx Integration | Donorfit",
+      "title": "Payrexx Integration: TWINT & PostFinance Donations | Donorfit",
       "description": "Offer Swiss payment methods such as TWINT and PostFinance to your supporters through the Payrexx integration in Donorfit."
     },
     "/integrations/razorpay": {
-      "title": "Razorpay Integration | Donorfit",
+      "title": "Razorpay Integration: UPI & Card Donations | Donorfit",
       "description": "Accept donations with cards, UPI, netbanking and wallets through the Razorpay integration in Donorfit."
     },
     "/integrations/brevo": {
@@ -165,12 +165,32 @@
       "description": "Donorfit’s commitment to providing inclusive, barrier-free digital fundraising tools aligned with WCAG 2.2 Level AA."
     },
     "/": {
-      "title": "Donorfit — Fundraising Technology Built for Nonprofits",
-      "description": "Donorfit brings donations, recurring giving, sponsorships, memberships and donor records together in one fundraising platform for nonprofit organisations."
+      "title": "Donorfit – Donation & Fundraising Platform for Nonprofits",
+      "description": "Fundraising platform for nonprofits: online donations, recurring giving, sponsorships, memberships and donor records, with 0% platform and transaction fees."
     }
   },
   "notFound": {
     "title": "Page not found | Donorfit",
     "description": "The page you are looking for could not be found."
+  },
+  "schema": {
+    "home": "Home",
+    "organization": "Donorfit is a fundraising and donor management platform for nonprofit organisations, provided by MYFUNDBOX GmbH in Wolfsburg, Germany.",
+    "appCategory": "Fundraising and donation management software",
+    "app": "Web-based fundraising platform for NGOs, charities, foundations, sponsorship and membership organisations: online donations, recurring giving, memberships, sponsorships, MoneyPool group fundraising, Water for All and Qurbani campaigns, a donor portal and payment gateway integrations.",
+    "features": [
+      "Online donation forms",
+      "Recurring donations (monthly and annual)",
+      "Membership management",
+      "Child and orphan sponsorship management",
+      "MoneyPool group fundraising",
+      "Water for All water well campaigns",
+      "Qurbani campaigns",
+      "Donor portal",
+      "Donor records",
+      "Payment gateways: Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay",
+      "Email platforms: Brevo and Mailchimp"
+    ],
+    "offer": "Free for organisations: 0% platform fees and 0% transaction fees. Donors can add an optional contribution at checkout to support Donorfit; it is never preselected and can be declined without affecting the donation. Optional add-on modules are priced separately."
   }
 }

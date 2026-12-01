@@ -15,6 +15,7 @@ import { APP_SIGNUP_URL, NEW_TAB } from '../../data/links.ts';
 import { PRODUCT_META, isHiddenProduct } from '../../data/productPages.ts';
 import { SOLUTION_ICONS, SOLUTION_ORDER, solutionRoute, type SolutionDetail, type SolutionSlug, type SolutionText } from '../../data/solutions.ts';
 import { CONTAINER, PSection, SectionTitle, PRODUCT_ICONS, PRODUCT_PHOTOS } from '../product/ProductKit.tsx';
+import { registerFaqs } from '../../seo/faqSchema.ts';
 
 export { CONTAINER, PSection, SectionTitle, SOLUTION_ICONS };
 
@@ -556,6 +557,7 @@ export function Sequence({
 
 export function SolutionFAQ({ text, id }: { text: SolutionText; id: string }) {
   const t = useT('solutions');
+  registerFaqs(text.faqs);
   return (
     <PSection labelledBy={id}>
       <div className={`${CONTAINER} grid gap-12 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-20`}>

@@ -479,7 +479,7 @@
         },
         {
           "q": "What are the payment options available for donation in Donorfit?",
-          "a": "Donorfit works with payment gateways such as Stripe, PayPal, GoCardless, Mollie and Micropayment, which together offer more than 15 payment methods. Which methods you can use depends on the provider you connect and your account with them."
+          "a": "Donorfit works with payment gateways such as Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay, which together offer more than 15 payment methods. Which methods you can use depends on the provider you connect and your account with them."
         },
         {
           "q": "Can I accept international donations with Donorfit?",

@@ -85,7 +85,8 @@
     },
     "ctaTitle": "Use {{name}} with Donorfit.",
     "ctaBody": "Talk to our team about your setup, or see every tool Donorfit connects with.",
-    "ctaAll": "See all integrations"
+    "ctaAll": "See all integrations",
+    "compareGateways": "Compare all payment gateways"
   },
   "flow": {
     "payments": {

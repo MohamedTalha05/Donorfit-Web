@@ -55,6 +55,7 @@ import KeyFigures from '../components/home/KeyFigures.tsx';
 import ZeroFeeBadge from '../components/home/ZeroFeeBadge.tsx';
 import HostingLocation from '../components/home/HostingLocation.tsx';
 import { PartnerEcosystem } from '../components/partners/PartnerLogos.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 
 /* ------------------------------------------------------------------ */
 /* Layout primitives                                                   */
@@ -315,6 +316,7 @@ export default function HomePage() {
   const { eur, int } = useFormat();
   const allFaqs = txFaqs<FAQ[]>('items') ?? [];
   const faqs = HOME_FAQ_INDEXES.map((i) => allFaqs[i]).filter(Boolean);
+  registerFaqs(faqs);
   const photo = (key: SectionPhotoKey) => ({ ...SECTION_PHOTOS[key], alt: t(`photos.${key}`) });
 
   const platformText = tx<{ title: string; description: string }[]>('platform.features');

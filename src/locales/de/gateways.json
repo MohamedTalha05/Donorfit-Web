@@ -18,8 +18,8 @@
     ],
     "facts": [
       {
-        "title": "5 Zahlungs-Gateway-Integrationen",
-        "text": "Stripe, PayPal, GoCardless, Mollie und Micropayment."
+        "title": "7 Zahlungs-Gateway-Integrationen",
+        "text": "Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay."
       },
       {
         "title": "Karten, Wallets, Lastschrift und mehr",
@@ -43,7 +43,9 @@
       "paypal": "Einer der meistgenutzten Online-Zahlungsdienste. Unterstützer:innen melden sich bei ihrem PayPal-Konto an und bestätigen die Zahlung, ohne Kartendaten einzugeben.",
       "gocardless": "Ein Spezialist für Bankzahlungen per Lastschrift, darunter SEPA-Lastschrift und Bacs-Lastschrift in Großbritannien. Gut geeignet für regelmäßige Spenden, Mitgliedsbeiträge und Patenschaften.",
       "mollie": "Ein Zahlungsanbieter mit Hauptsitz in Amsterdam, der Kartenzahlungen und beliebte lokale europäische Zahlungsarten wie iDEAL und Bancontact anbietet.",
-      "micropayment": "Ein Zahlungsdienstleister mit Sitz in Deutschland, der Zahlungsarten anbietet, die viele Spender:innen in Deutschland kennen, etwa Lastschrift, Kartenzahlungen und Vorkasse per Überweisung."
+      "micropayment": "Ein Zahlungsdienstleister mit Sitz in Deutschland, der Zahlungsarten anbietet, die viele Spender:innen in Deutschland kennen, etwa Lastschrift, Kartenzahlungen und Vorkasse per Überweisung.",
+      "payrexx": "Ein Zahlungsdienstleister mit Schwerpunkt Schweiz, der TWINT und PostFinance sowie Karten von Visa, Mastercard und American Express anbietet.",
+      "razorpay": "Ein Zahlungs-Gateway mit Sitz in Bengaluru, das vor allem in Indien tätig ist und Karten, UPI, Netbanking und Wallets anbietet."
     },
     "note": "Die Listen zeigen, was der jeweilige Zahlungsanbieter anbietet. Welche Zahlungsarten, Länder und Währungen Ihrer Organisation zur Verfügung stehen, hängt vom Zahlungsanbieter, Ihrem Konto dort und Ihren Einstellungen ab."
   },
@@ -171,7 +173,7 @@
     "items": [
       {
         "title": "Mehrere Zahlungsanbieter zur Auswahl",
-        "text": "Wählen Sie aus fünf integrierten Zahlungs-Gateways, statt an einen Anbieter gebunden zu sein."
+        "text": "Wählen Sie aus sieben integrierten Zahlungs-Gateways, statt an einen Anbieter gebunden zu sein."
       },
       {
         "title": "Bequeme Optionen für Spender:innen",
@@ -221,7 +223,7 @@
     "items": [
       {
         "question": "Welche Zahlungs-Gateways unterstützt Donorfit?",
-        "answer": "Donorfit ist mit fünf Zahlungs-Gateways integriert: Stripe, PayPal, GoCardless, Mollie und Micropayment. Für jeden gibt es eine eigene Integrationsseite, die die angebotenen Zahlungsarten beschreibt und erklärt, was Sie vor dem Verbinden benötigen."
+        "answer": "Donorfit ist mit sieben Zahlungs-Gateways integriert: Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay. Für jeden gibt es eine eigene Integrationsseite, die die angebotenen Zahlungsarten beschreibt und erklärt, was Sie vor dem Verbinden benötigen."
       },
       {
         "question": "Bietet Donorfit mehrere Zahlungs-Gateway-Integrationen?",

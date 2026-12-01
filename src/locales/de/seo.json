@@ -17,8 +17,8 @@
       "description": "Mitgliederaufnahme, Beitragseinzug, automatische Verlängerungserinnerungen und Mitgliederkommunikation – übersichtlich an einem Ort."
     },
     "/donations": {
-      "title": "Spendentechnologie für NGOs & Vereine | Donorfit",
-      "description": "Konversionsstarke Spendenseiten in Ihrem Design – mit SEPA-Lastschrift, Karten, Apple Pay, automatischen Zuwendungsbestätigungen und ohne Lock-in."
+      "title": "Online-Spendensoftware für NGOs & Vereine | Donorfit",
+      "description": "Einmalige und regelmäßige Spenden online sammeln: Spendenformulare für Ihre Website, Ihr Zahlungsanbieter und Spenderdaten an einem Ort. 0 % Gebühren."
     },
     "/recurring-management": {
       "title": "Wiederkehrende Zahlungen verwalten für Vereine | Donorfit",
@@ -26,7 +26,7 @@
     },
     "/donor-portal": {
       "title": "Spenderportal – Spenden online verwalten | Donorfit",
-      "description": "Ein sicheres Selbstbedienungsportal für Spender:innen: Anmeldung per E-Mail und Code, Spendenhistorie, Belege und Bescheinigungen herunterladen und regelmäßige Spenden verwalten."
+      "description": "Sicheres Selbstbedienungsportal für Spender:innen: Anmeldung per E-Mail und Code, Spendenhistorie, Belege herunterladen und regelmäßige Spenden verwalten."
     },
     "/campaign-management": {
       "title": "Wirkungsvolles Management von Fundraising-Kampagnen | Donorfit",
@@ -86,46 +86,46 @@
     },
     "/faqs": {
       "title": "Häufige Fragen – Non-Profit-Plattform & Zahlungen | Donorfit",
-      "description": "Antworten auf häufige Fragen zur Einführung von Donorfit, zur SEPA-Lastschrift, zur DSGVO, zu Zuwendungsbestätigungen und zu den Preisen."
+      "description": "Antworten zu Donorfit: 0 % Gebühren für Organisationen, Zahlungs-Gateways wie Razorpay und Payrexx, regelmäßige Spenden, DSGVO, Zuwendungsbestätigungen und Einstieg."
     },
     "/pricing": {
-      "title": "Preise – kostenlose Fundraising-Plattform | Donorfit",
-      "description": "Donorfit ist für Organisationen kostenlos: 0 % Plattformgebühren und 0 % Transaktionsgebühren. Spender:innen können Donorfit beim Bezahlen freiwillig unterstützen. Sehen Sie, was enthalten ist und welche Zusatzmodule es gibt."
+      "title": "Preise: 0 % Plattform- und Transaktionsgebühren | Donorfit",
+      "description": "Donorfit ist für Organisationen kostenlos: 0 % Plattform- und 0 % Transaktionsgebühren. Spender:innen können Donorfit beim Bezahlen freiwillig unterstützen."
     },
     "/integrations": {
-      "title": "Integrationen: Stripe, PayPal, Mollie, Mailchimp | Donorfit",
-      "description": "Verbinden Sie Donorfit mit den Zahlungsanbietern Stripe, PayPal, GoCardless, Micropayment und Mollie sowie mit den E-Mail-Plattformen Brevo und Mailchimp."
+      "title": "Integrationen: Stripe, PayPal, Razorpay & mehr | Donorfit",
+      "description": "Verbinden Sie Donorfit mit den Zahlungs-Gateways Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay sowie mit den E-Mail-Plattformen Brevo und Mailchimp."
     },
     "/payment-gateways": {
       "title": "Mehrere Zahlungs-Gateways für Non-Profits | Donorfit",
-      "description": "Zahlungs-Gateway-Integrationen von Donorfit: Stripe, PayPal, GoCardless, Mollie und Micropayment. Online-Spendenzahlungen für Vereine und Organisationen."
+      "description": "Donorfit ist mit sieben Zahlungs-Gateways integriert: Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay. Zahlungsarten für Online-Spenden im Vergleich."
     },
     "/integrations/stripe": {
-      "title": "Stripe-Integration | Donorfit",
+      "title": "Stripe-Integration für Online-Spenden | Donorfit",
       "description": "Nehmen Sie Karten- und Wallet-Zahlungen über Ihre Donorfit-Spendenformulare an – abgewickelt von Stripe."
     },
     "/integrations/paypal": {
-      "title": "PayPal-Integration | Donorfit",
+      "title": "PayPal-Integration für Online-Spenden | Donorfit",
       "description": "Lassen Sie Spender:innen in Ihren Donorfit-Spendenformularen mit ihrem PayPal-Konto spenden."
     },
     "/integrations/gocardless": {
-      "title": "GoCardless-Integration | Donorfit",
+      "title": "GoCardless-Integration für Spenden per Lastschrift | Donorfit",
       "description": "Ziehen Sie einmalige und wiederkehrende Spenden, Mitgliedsbeiträge und Patenschaften per SEPA- oder Bacs-Lastschrift über die GoCardless-Integration ein."
     },
     "/integrations/micropayment": {
-      "title": "Micropayment-Integration | Donorfit",
+      "title": "Micropayment-Integration für Online-Spenden | Donorfit",
       "description": "Bieten Sie Spender:innen in Deutschland vertraute Zahlungsarten über Micropayment an."
     },
     "/integrations/mollie": {
-      "title": "Mollie-Integration | Donorfit",
+      "title": "Mollie-Integration für Online-Spenden | Donorfit",
       "description": "Bieten Sie Ihren Unterstützer:innen Kartenzahlungen und beliebte europäische Zahlungsarten wie iDEAL und Bancontact über die Mollie-Integration an."
     },
     "/integrations/payrexx": {
-      "title": "Payrexx-Integration | Donorfit",
+      "title": "Payrexx-Integration: Spenden per TWINT & PostFinance | Donorfit",
       "description": "Bieten Sie Ihren Unterstützer:innen Schweizer Zahlungsarten wie TWINT und PostFinance über die Payrexx-Integration in Donorfit an."
     },
     "/integrations/razorpay": {
-      "title": "Razorpay-Integration | Donorfit",
+      "title": "Razorpay-Integration: Spenden per UPI & Karte | Donorfit",
       "description": "Nehmen Sie Spenden per Karte, UPI, Netbanking und Wallets über die Razorpay-Integration in Donorfit an."
     },
     "/integrations/brevo": {
@@ -165,12 +165,32 @@
       "description": "Das Engagement von Donorfit für inklusive, barrierefreie digitale Fundraising-Werkzeuge gemäß WCAG 2.2 Stufe AA."
     },
     "/": {
-      "title": "Donorfit – Fundraising-Technologie für Non-Profit-Organisationen",
-      "description": "Verwalten Sie Spenden, Patenschaften, Mitgliedschaften und Spenderbeziehungen auf einer Plattform für NGOs und gemeinnützige Organisationen – mit weniger Aufwand."
+      "title": "Donorfit – Spenden- und Fundraising-Plattform für Non-Profits",
+      "description": "Fundraising-Plattform für Non-Profits: Online-Spenden, regelmäßige Spenden, Patenschaften, Mitgliedschaften und Spenderdaten – mit 0 % Plattform- und Transaktionsgebühren."
     }
   },
   "notFound": {
     "title": "Seite nicht gefunden | Donorfit",
     "description": "Die gesuchte Seite konnte leider nicht gefunden werden."
+  },
+  "schema": {
+    "home": "Startseite",
+    "organization": "Donorfit ist eine Fundraising- und Spenderverwaltungsplattform für gemeinnützige Organisationen, bereitgestellt von der MYFUNDBOX GmbH in Wolfsburg.",
+    "appCategory": "Fundraising- und Spendenverwaltungssoftware",
+    "app": "Webbasierte Fundraising-Plattform für NGOs, Vereine, Stiftungen, Patenschafts- und Mitgliederorganisationen: Online-Spenden, regelmäßige Spenden, Mitgliedschaften, Patenschaften, MoneyPool-Gemeinschaftsaktionen, Kampagnen für Wasser für alle und Qurbani, ein Spenderportal und Zahlungs-Gateway-Integrationen.",
+    "features": [
+      "Online-Spendenformulare",
+      "Regelmäßige Spenden (monatlich und jährlich)",
+      "Mitgliederverwaltung",
+      "Verwaltung von Kinder- und Waisenpatenschaften",
+      "MoneyPool-Gemeinschaftsaktionen",
+      "Brunnenkampagnen mit Wasser für alle",
+      "Qurbani-Kampagnen",
+      "Spenderportal",
+      "Spenderdaten",
+      "Zahlungs-Gateways: Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay",
+      "E-Mail-Plattformen: Brevo und Mailchimp"
+    ],
+    "offer": "Für Organisationen kostenlos: 0 % Plattformgebühren und 0 % Transaktionsgebühren. Spender:innen können beim Bezahlen einen freiwilligen Beitrag zur Unterstützung von Donorfit hinzufügen; er ist nie vorausgewählt und kann abgelehnt werden, ohne die Spende zu beeinflussen. Optionale Zusatzmodule werden separat berechnet."
   }
 }

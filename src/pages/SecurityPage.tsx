@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import HomeLink from '../components/home/HomeLink.tsx';
 import GeneralTestimonialSection from '../components/social/GeneralTestimonialSection.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 
 const PILLARS = [
   { key: 'sovereignty', icon: Server, iconClass: 'bg-emerald-50 text-emerald-700' },
@@ -43,6 +44,7 @@ export default function SecurityPage() {
   const heroBadges = tx<string[]>('security.hero.badges');
   const gdprRights = tx<{ title: string; text: string }[]>('security.gdpr.rights');
   const securityFaqs = tx<{ question: string; answer: string }[]>('security.faq.items');
+  registerFaqs(securityFaqs);
 
   return (
     <div className="space-y-24 sm:space-y-32 lg:space-y-36 pb-24">
@@ -173,11 +175,9 @@ export default function SecurityPage() {
                   <span>{faq.question}</span>
                   <ChevronDown className={`w-4 h-4 text-neutral-500 shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
                 </button>
-                {isOpen && (
-                  <div className="px-4 sm:px-5 pb-5 pt-1 text-xs text-neutral-600 leading-relaxed border-t border-neutral-100">
-                    {faq.answer}
-                  </div>
-                )}
+                <div hidden={!isOpen} className="px-4 sm:px-5 pb-5 pt-1 text-xs text-neutral-600 leading-relaxed border-t border-neutral-100">
+                  {faq.answer}
+                </div>
               </div>
             );
           })}

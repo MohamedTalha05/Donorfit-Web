@@ -54,6 +54,8 @@ function setLink(rel: string, href: string, hreflang?: string) {
 
 /** Default share image/type from index.html, restored when leaving an article. */
 let defaults: { type: string; image: string; twitterImage: string } | null = null;
+/** "<lang>:<route>" of the page the browser loaded (its JSON-LD in <head> belongs to that page only). */
+let loadedPage: string | null = null;
 
 /** Per-route, per-language <title>, meta description, Open Graph, canonical and hreflang alternates. */
 export default function SEOHead() {
@@ -61,6 +63,12 @@ export default function SEOHead() {
   const { lang } = useI18n();
 
   useEffect(() => {
+    // The build writes schema.org JSON-LD for the page that was loaded. After navigating inside the app it
+    // would describe the wrong page, so it is removed (crawlers load each URL directly and get its own data).
+    const pageKey = `${lang}:${currentRoute}`;
+    loadedPage ??= pageKey;
+    if (pageKey !== loadedPage) document.head.querySelectorAll('script[type="application/ld+json"]').forEach((el) => el.remove());
+
     const { title, description } = metaFor(currentRoute, lang);
     document.title = title;
     setMeta('meta[name="description"]', 'name', 'description', description);

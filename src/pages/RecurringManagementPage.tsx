@@ -31,6 +31,7 @@ import { CONTAINER, PSection, SectionTitle } from '../components/product/Product
 import CustomerLogoSection from '../components/social/CustomerLogoSection.tsx';
 import TestimonialSection from '../components/social/TestimonialSection.tsx';
 import ContentPhoto from '../components/ContentPhoto.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 /**
  * Recurring payments are explicitly documented only for GoCardless
  * (integrations.json → pages.gocardless.offered: "One-off and recurring payments").
@@ -136,6 +137,7 @@ export default function RecurringManagementPage() {
   const steps = tx<{ title: string; text: string }[]>('steps.items');
   const benefits = tx<{ title: string; text: string }[]>('benefits.items');
   const faqs = tx<{ question: string; answer: string }[]>('faq.items');
+  registerFaqs(faqs);
 
   const documented = PAYMENT_INTEGRATIONS.filter((p) => RECURRING_DOCUMENTED.includes(p.id));
   const toConfirm = PAYMENT_INTEGRATIONS.filter((p) => !RECURRING_DOCUMENTED.includes(p.id));

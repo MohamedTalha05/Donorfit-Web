@@ -280,7 +280,18 @@ export default function IntegrationDetailPage({ id }: { id: string }) {
               <h2 id="int-related" className="text-2xl font-extrabold text-navy-950 sm:text-3xl">
                 {t(`detail.related.${category}`)}
               </h2>
-              <BackLink />
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+                {category === 'payments' && (
+                  <HomeLink
+                    to="/payment-gateways"
+                    className="inline-flex items-center gap-2 rounded-lg text-sm font-semibold text-brand-700 transition-colors hover:text-brand-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+                  >
+                    {t('detail.compareGateways')}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </HomeLink>
+                )}
+                <BackLink />
+              </div>
             </div>
             <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {related.map((r) => (

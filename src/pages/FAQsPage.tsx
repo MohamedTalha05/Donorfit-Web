@@ -12,15 +12,19 @@ interface FAQEntry {
   category: string;
   /** Stable, language-neutral key used for filtering */
   categoryKey: Exclude<CategoryKey, 'all'>;
+  /** Optional page on the site that covers the topic in more detail. */
+  link?: { to: string; label: string };
 }
 import { HelpCircle, ChevronDown, Search, ArrowRight, MessageSquare } from 'lucide-react';
 import HomeLink from '../components/home/HomeLink.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 
 export default function FAQsPage() {
   const { openBookDemo } = useModal();
   const t = useT('faqs');
   const tx = useTx('faqs');
   const faqs = tx<FAQEntry[]>('items') ?? [];
+  registerFaqs(faqs);
   const [selectedCategory, setSelectedCategory] = useState<CategoryKey>('all');
   const [searchQuery, setSearchQuery] = useState<string>('');
   const [openIndex, setOpenIndex] = useState<number | null>(0);
@@ -107,14 +111,21 @@ export default function FAQsPage() {
                     <span>{faq.question}</span>
                     <ChevronDown className={`w-4 h-4 text-neutral-500 shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
                   </button>
-                  {isOpen && (
-                    <div className="px-4 sm:px-5 pb-5 pt-1 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100">
-                      <div className="text-[11px] tabular-nums text-emerald-700 font-semibold mb-2 uppercase tracking-wider">
-                        {t('page.categoryLabel', { category: faq.category })}
-                      </div>
-                      <p>{faq.answer}</p>
+                  {/* Answers stay in the HTML (hidden until opened) so search engines and AI tools can read them. */}
+                  <div hidden={!isOpen} className="px-4 sm:px-5 pb-5 pt-1 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100">
+                    <div className="text-[11px] tabular-nums text-emerald-700 font-semibold mb-2 uppercase tracking-wider">
+                      {t('page.categoryLabel', { category: faq.category })}
                     </div>
-                  )}
+                    <p>{faq.answer}</p>
+                    {faq.link && (
+                      <p className="mt-3">
+                        <HomeLink to={faq.link.to} className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 hover:text-emerald-800">
+                          {faq.link.label}
+                          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                        </HomeLink>
+                      </p>
+                    )}
+                  </div>
                 </div>
               );
             })}

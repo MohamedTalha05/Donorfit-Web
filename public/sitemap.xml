@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://donorfit.com/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/" />
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/donations</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/donations" />
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/donations</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/donations" />
@@ -146,7 +146,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/recurring-management</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/recurring-management" />
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/recurring-management</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/recurring-management" />
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/solutions/for-ngos</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-ngos" />
@@ -227,7 +227,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/solutions/for-ngos</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-ngos" />
@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/solutions/for-charities</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-charities" />
@@ -245,7 +245,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/solutions/for-charities</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-charities" />
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/solutions/for-foundations</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-foundations" />
@@ -263,7 +263,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/solutions/for-foundations</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-foundations" />
@@ -272,7 +272,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/solutions/for-sponsorship-orgs</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-sponsorship-orgs" />
@@ -281,7 +281,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/solutions/for-sponsorship-orgs</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-sponsorship-orgs" />
@@ -290,7 +290,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/solutions/for-membership-orgs</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-membership-orgs" />
@@ -299,7 +299,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/solutions/for-membership-orgs</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-membership-orgs" />
@@ -308,7 +308,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/solutions/for-international-orgs</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-international-orgs" />
@@ -317,7 +317,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/solutions/for-international-orgs</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/solutions/for-international-orgs" />
@@ -380,7 +380,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations" />
@@ -389,7 +389,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations" />
@@ -398,7 +398,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/payment-gateways</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/payment-gateways" />
@@ -407,7 +407,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/payment-gateways</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/payment-gateways" />
@@ -416,7 +416,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/stripe</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/stripe" />
@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/stripe</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/stripe" />
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/paypal</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/paypal" />
@@ -443,7 +443,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/paypal</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/paypal" />
@@ -452,7 +452,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/gocardless</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/gocardless" />
@@ -461,7 +461,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/gocardless</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/gocardless" />
@@ -470,7 +470,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/micropayment</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/micropayment" />
@@ -479,7 +479,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/micropayment</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/micropayment" />
@@ -488,7 +488,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/mollie</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/mollie" />
@@ -497,7 +497,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/mollie</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/mollie" />
@@ -506,7 +506,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/payrexx</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/payrexx" />
@@ -515,7 +515,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/payrexx</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/payrexx" />
@@ -524,7 +524,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/integrations/razorpay</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/razorpay" />
@@ -533,7 +533,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/integrations/razorpay</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/integrations/razorpay" />
@@ -650,7 +650,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/pricing</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/pricing" />
@@ -659,7 +659,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/pricing</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/pricing" />
@@ -668,7 +668,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/faqs</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/faqs" />
@@ -677,7 +677,7 @@
   </url>
   <url>
     <loc>https://donorfit.com/de/faqs</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://donorfit.com/faqs" />

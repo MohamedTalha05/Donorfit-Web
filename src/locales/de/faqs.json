@@ -16,13 +16,21 @@
       "question": "Wo werden Daten bei Donorfit verarbeitet und ist Donorfit DSGVO-konform?",
       "answer": "Donorfit wird von der MYFUNDBOX GmbH in Deutschland bereitgestellt und verarbeitet personenbezogene Daten gemäß der Datenschutz-Grundverordnung (DSGVO). Verbindungen sind verschlüsselt, und Organisationen können einen Auftragsverarbeitungsvertrag abschließen. Details zu Hosting und Dienstleistern finden Sie in unserer Datenschutzerklärung.",
       "category": "Sicherheit & Compliance",
-      "categoryKey": "security"
+      "categoryKey": "security",
+      "link": {
+        "to": "/security",
+        "label": "Sicherheit und Datenschutz"
+      }
     },
     {
       "question": "Welche Zahlungsarten unterstützt Donorfit?",
-      "answer": "Die Zahlungsarten stammen vom Zahlungsanbieter, den Sie verbinden. Über die integrierten Anbieter (Stripe, PayPal, GoCardless, Mollie und Micropayment) gehören dazu Kredit- und Debitkarten, Apple Pay und Google Pay, SEPA- und Bacs-Lastschrift, PayPal, Überweisung, iDEAL und Bancontact. Welche davon Ihnen zur Verfügung stehen, hängt vom Anbieter und Ihrem Konto ab.",
+      "answer": "Die Zahlungsarten stammen vom Zahlungsanbieter, den Sie verbinden. Über die integrierten Anbieter (Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay) gehören dazu Kredit- und Debitkarten, Apple Pay und Google Pay, SEPA- und Bacs-Lastschrift, PayPal, Überweisung, iDEAL und Bancontact. Welche davon Ihnen zur Verfügung stehen, hängt vom Anbieter und Ihrem Konto ab.",
       "category": "Zahlungen & Banking",
-      "categoryKey": "payments"
+      "categoryKey": "payments",
+      "link": {
+        "to": "/payment-gateways",
+        "label": "Alle Zahlungs-Gateways"
+      }
     },
     {
       "question": "Wie erstellt Donorfit Zuwendungs­bestätigungen in Europa?",
@@ -52,13 +60,21 @@
       "question": "Wie funktioniert die Preisgestaltung von Donorfit?",
       "answer": "Donorfit ist kostenlos nutzbar. Es gibt keine Plattformgebühr und keine Transaktionsgebühren für Ihre Organisation – sie erhält jede Spende in voller Höhe. Spender:innen können Donorfit beim Bezahlen mit einem freiwilligen Beitrag unterstützen. Optionale Zusatzmodule wie Membership, Sponsorship, MoneyPool, Wasser für alle, Qurbani und Recurring Subscription werden separat erworben – Details finden Sie auf unserer Preisseite oder bei unserem Team.",
       "category": "Preise",
-      "categoryKey": "pricing"
+      "categoryKey": "pricing",
+      "link": {
+        "to": "/pricing",
+        "label": "Preise"
+      }
     },
     {
       "question": "Ist Donorfit für Organisationen kostenlos?",
       "answer": "Ja. Organisationen zahlen Donorfit weder eine Plattformgebühr noch Transaktionsgebühren. Optionale Zusatzmodule haben einen eigenen Preis.",
       "category": "Preise",
-      "categoryKey": "pricing"
+      "categoryKey": "pricing",
+      "link": {
+        "to": "/pricing",
+        "label": "Preise"
+      }
     },
     {
       "question": "Zahlen Organisationen Gebühren für Zahlungsanbieter?",
@@ -83,6 +99,56 @@
       "answer": "Nein. Der Beitrag ist freiwillig und wird nie automatisch hinzugefügt oder vorausgewählt. Spender:innen können einen Betrag wählen oder ablehnen und ihre Spende in jedem Fall abschließen. Der Beitrag kommt zur Spende hinzu und wird nie von dem Betrag für Ihre Organisation abgezogen.",
       "category": "Preise",
       "categoryKey": "pricing"
+    },
+    {
+      "question": "Was können Organisationen mit Donorfit machen?",
+      "answer": "Donorfit ist eine webbasierte Fundraising-Plattform. Organisationen sammeln damit einmalige und regelmäßige Spenden online, verwalten Mitgliedschaften, Kinder- und Waisenpatenschaften, MoneyPool-Gemeinschaftsaktionen, Brunnen- und Qurbani-Kampagnen und bieten Unterstützer:innen ein Spenderportal. Ihre Organisation bindet ihren eigenen Zahlungsanbieter an, und Donorfit erfasst, wer wie viel für welchen Zweck gegeben hat.",
+      "category": "Allgemein",
+      "categoryKey": "general",
+      "link": {
+        "to": "/donations",
+        "label": "Online-Spenden"
+      }
+    },
+    {
+      "question": "Unterstützt Donorfit regelmäßige Spenden?",
+      "answer": "Ja. Donorfit unterstützt monatliche und jährliche Spenden mit automatischem Einzug, sofern Ihre Einrichtung und Ihr Zahlungsanbieter wiederkehrende Zahlungen unterstützen. GoCardless nennt wiederkehrende Lastschriftzahlungen auf seiner Donorfit-Integrationsseite; bei anderen Anbietern klären Sie die Verfügbarkeit für Ihr Konto bitte mit unserem Team.",
+      "category": "Zahlungen & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/recurring-management",
+        "label": "Wiederkehrende Zahlungen"
+      }
+    },
+    {
+      "question": "Können wir Spenden über Razorpay annehmen?",
+      "answer": "Ja. Donorfit ist mit Razorpay integriert, einem Zahlungs-Gateway mit Sitz in Bengaluru, das vor allem in Indien tätig ist. Es bietet Kredit- und Debitkarten, UPI, Netbanking und Wallets. Für die Anbindung benötigen Sie ein von Razorpay verifiziertes Konto Ihrer Organisation und Administratorzugriff auf das Razorpay-Dashboard.",
+      "category": "Zahlungen & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/integrations/razorpay",
+        "label": "Razorpay-Integration"
+      }
+    },
+    {
+      "question": "Können Organisationen, die Spenden in Indien sammeln, Donorfit nutzen?",
+      "answer": "Organisationen, die Spenden in Indien sammeln, können Razorpay anbinden. Razorpay bietet dort verbreitete Zahlungsarten wie UPI, Netbanking, Karten und Wallets. Welche Zahlungsarten verfügbar sind, hängt von Ihrem Razorpay-Konto ab. Organisationen zahlen Donorfit weder Plattform- noch Transaktionsgebühren. Unser Team prüft gern Ihre Einrichtung.",
+      "category": "Zahlungen & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/integrations/razorpay",
+        "label": "Razorpay-Integration"
+      }
+    },
+    {
+      "question": "Können wir Spenden über Payrexx annehmen?",
+      "answer": "Ja. Donorfit ist mit Payrexx integriert, einem Zahlungsdienstleister mit Schwerpunkt Schweiz. Payrexx bietet TWINT und PostFinance sowie Karten von Visa, Mastercard und American Express und zahlt je nach Kontoeinstellung in Schweizer Franken oder Euro aus. Für die Anbindung benötigen Sie ein von Payrexx verifiziertes Konto Ihrer Organisation.",
+      "category": "Zahlungen & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/integrations/payrexx",
+        "label": "Payrexx-Integration"
+      }
     }
   ],
   "categories": {

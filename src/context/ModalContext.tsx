@@ -40,7 +40,8 @@ interface ModalContextType {
 
 const ModalContext = createContext<ModalContextType | undefined>(undefined);
 
-export function ModalProvider({ children }: { children: ReactNode }) {
+/** initialPath: the URL path to render on the server (build-time prerendering); the browser uses its own location. */
+export function ModalProvider({ children, initialPath }: { children: ReactNode; initialPath?: string }) {
   const [isBookDemoOpen, setIsBookDemoOpen] = useState(false);
   const [isGetStartedOpen, setIsGetStartedOpen] = useState(false);
   const [isCookieSettingsOpen, setIsCookieSettingsOpen] = useState(false);
@@ -48,7 +49,7 @@ export function ModalProvider({ children }: { children: ReactNode }) {
 
   // The browser pathname is the source of truth: '/de/…' = German, anything else = English.
   const [pathname, setPathname] = useState<string>(() => {
-    if (typeof window === 'undefined') return '/';
+    if (typeof window === 'undefined') return redirectPath(initialPath ?? '/');
     const original = window.location.pathname || '/';
     const path = redirectPath(original);
     if (path !== original) window.history.replaceState({}, '', path + window.location.search + window.location.hash);

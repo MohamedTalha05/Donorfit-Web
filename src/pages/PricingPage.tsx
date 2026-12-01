@@ -31,6 +31,7 @@ import GeneralTestimonialSection from '../components/social/GeneralTestimonialSe
 import ZeroFeeHighlight from '../components/fees/ZeroFeeHighlight.tsx';
 import { FeeCalculator, FreeModel } from '../components/fees/FreeModel.tsx';
 import KeyFigures from '../components/home/KeyFigures.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 /* ------------------------------------------------------------------ *
  * Content source: https://donorfit.com/en/pricing-plan/
  * Plan features, add-on names, stats and footnotes use the reference
@@ -104,6 +105,7 @@ export default function PricingPage() {
   const planFeatures = tx<string[]>('pricing.plan.features');
   const heroStats = tx<{ value: string; label: string }[]>('pricing.hero.stats');
   const pricingFaqs = tx<{ q: string; a: string }[]>('pricing.faq.items');
+  registerFaqs(pricingFaqs?.map((f) => ({ question: f.q, answer: f.a })));
 
   const volumeAmount = useMemo(
     () =>

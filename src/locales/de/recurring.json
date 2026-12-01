@@ -179,7 +179,7 @@
       },
       {
         "question": "Welche Zahlungs-Gateways unterstützen wiederkehrende Zahlungen?",
-        "answer": "Auf seiner Donorfit-Integrationsseite führt GoCardless einmalige und wiederkehrende Zahlungen per Lastschrift ausdrücklich auf. Stripe, PayPal, Mollie und Micropayment sind ebenfalls integriert, wiederkehrende Zahlungen sind auf ihren Donorfit-Integrationsseiten jedoch nicht dokumentiert. Bitte klären Sie daher die Verfügbarkeit für Ihr Konto mit unserem Team."
+        "answer": "Auf seiner Donorfit-Integrationsseite führt GoCardless einmalige und wiederkehrende Zahlungen per Lastschrift ausdrücklich auf. Stripe, PayPal, Mollie, Micropayment, Payrexx und Razorpay sind ebenfalls integriert, wiederkehrende Zahlungen sind auf ihren Donorfit-Integrationsseiten jedoch nicht dokumentiert. Bitte klären Sie daher die Verfügbarkeit für Ihr Konto mit unserem Team."
       },
       {
         "question": "Können Mitglieder wiederkehrende Mitgliedsbeiträge zahlen?",

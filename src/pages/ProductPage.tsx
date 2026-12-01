@@ -32,6 +32,7 @@ import ContentPhoto from '../components/ContentPhoto.tsx';
 import type { ContentPhotoKey } from '../data/contentPhotos.ts';
 import ZeroFeeHighlight from '../components/fees/ZeroFeeHighlight.tsx';
 import { PaymentPartners } from '../components/partners/PartnerLogos.tsx';
+import { registerFaqs } from '../seo/faqSchema.ts';
 /** Photo shown above the "how it works" steps, matched to each feature page. */
 const WORKFLOW_PHOTOS: Record<string, ContentPhotoKey | undefined> = {
   donations: 'donationsHandover',
@@ -53,6 +54,7 @@ export default function ProductPage({ slug }: ProductPageProps) {
     return structure && text ? { ...structure, ...text } : undefined;
   };
   const product = getProduct(slug);
+  registerFaqs(product?.faqs);
   const { openBookDemo, openGetStarted, navigateTo } = useModal();
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [visualMode, setVisualMode] = useState<'app' | 'photo'>('app');
@@ -354,11 +356,9 @@ export default function ProductPage({ slug }: ProductPageProps) {
                   <span>{faq.question}</span>
                   <ChevronDown className={`w-4 h-4 text-neutral-500 shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
                 </button>
-                {isOpen && (
-                  <div className="px-5 pb-5 pt-1 text-xs text-neutral-600 leading-relaxed border-t border-neutral-100">
-                    {faq.answer}
-                  </div>
-                )}
+                <div hidden={!isOpen} className="px-5 pb-5 pt-1 text-xs text-neutral-600 leading-relaxed border-t border-neutral-100">
+                  {faq.answer}
+                </div>
               </div>
             );
           })}

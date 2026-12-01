@@ -479,7 +479,7 @@
         },
         {
           "q": "Welche Zahlungsarten stehen für Spenden in Donorfit zur Verfügung?",
-          "a": "Donorfit arbeitet mit Zahlungs-Gateways wie Stripe, PayPal, GoCardless, Mollie und Micropayment, die zusammen mehr als 15 Zahlungsarten anbieten. Welche davon Sie nutzen können, hängt vom verbundenen Anbieter und Ihrem Konto dort ab."
+          "a": "Donorfit arbeitet mit Zahlungs-Gateways wie Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx und Razorpay, die zusammen mehr als 15 Zahlungsarten anbieten. Welche davon Sie nutzen können, hängt vom verbundenen Anbieter und Ihrem Konto dort ab."
         },
         {
           "q": "Kann ich mit Donorfit internationale Spenden annehmen?",

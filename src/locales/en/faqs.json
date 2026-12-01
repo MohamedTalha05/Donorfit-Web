@@ -16,13 +16,21 @@
       "question": "Where is Donorfit data processed and is it GDPR-compliant?",
       "answer": "Donorfit is provided by MYFUNDBOX GmbH in Germany and processes personal data in line with the General Data Protection Regulation (GDPR). Connections are encrypted, and organisations can conclude a data processing agreement. Details on hosting and service providers are in our privacy policy.",
       "category": "Security & Compliance",
-      "categoryKey": "security"
+      "categoryKey": "security",
+      "link": {
+        "to": "/security",
+        "label": "Security and data protection"
+      }
     },
     {
       "question": "Which payment methods does Donorfit support?",
-      "answer": "Payment methods come from the payment provider you connect. Across the integrated providers (Stripe, PayPal, GoCardless, Mollie and Micropayment), they include credit and debit cards, Apple Pay and Google Pay, SEPA and Bacs Direct Debit, PayPal, bank transfer, iDEAL and Bancontact. Which methods are available to you depends on the provider and your account.",
+      "answer": "Payment methods come from the payment provider you connect. Across the integrated providers (Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay), they include credit and debit cards, Apple Pay and Google Pay, SEPA and Bacs Direct Debit, PayPal, bank transfer, iDEAL and Bancontact, TWINT and PostFinance (Payrexx), and UPI, netbanking and wallets (Razorpay). Which methods are available to you depends on the provider and your account.",
       "category": "Payments & Banking",
-      "categoryKey": "payments"
+      "categoryKey": "payments",
+      "link": {
+        "to": "/payment-gateways",
+        "label": "All payment gateways"
+      }
     },
     {
       "question": "How does Donorfit handle charitable tax receipts in Europe?",
@@ -52,13 +60,21 @@
       "question": "How does Donorfit pricing work?",
       "answer": "Donorfit is free to use. There is no platform fee and there are no transaction fees for your organisation, so it receives the full amount of each donation. Donors can optionally support Donorfit with a contribution at checkout. Optional add-ons such as Membership, Sponsorship, MoneyPool, Water for All, Qurbani and Recurring Subscription are purchased separately – see our Pricing page or contact our team for details.",
       "category": "Pricing",
-      "categoryKey": "pricing"
+      "categoryKey": "pricing",
+      "link": {
+        "to": "/pricing",
+        "label": "Pricing"
+      }
     },
     {
       "question": "Is Donorfit free for organisations?",
       "answer": "Yes. Organisations pay no platform fee and no transaction fees to Donorfit. Optional add-on modules are priced separately.",
       "category": "Pricing",
-      "categoryKey": "pricing"
+      "categoryKey": "pricing",
+      "link": {
+        "to": "/pricing",
+        "label": "Pricing"
+      }
     },
     {
       "question": "Do organisations pay payment gateway fees?",
@@ -83,6 +99,56 @@
       "answer": "No. The contribution is optional and is never added automatically or preselected. Donors can choose an amount or decline, and they can complete their donation either way. The contribution is paid on top of the donation and is never deducted from the amount for your organisation.",
       "category": "Pricing",
       "categoryKey": "pricing"
+    },
+    {
+      "question": "What can organisations do with Donorfit?",
+      "answer": "Donorfit is a web-based fundraising platform. Organisations use it to collect one-off and recurring donations online, run memberships, child and orphan sponsorships, MoneyPool group fundraising, water well and Qurbani campaigns, and give supporters a donor portal. Your organisation connects its own payment gateway, and Donorfit records who gave, how much and to which cause.",
+      "category": "General",
+      "categoryKey": "general",
+      "link": {
+        "to": "/donations",
+        "label": "Online donations"
+      }
+    },
+    {
+      "question": "Does Donorfit support recurring donations?",
+      "answer": "Yes. Donorfit supports monthly and annual giving with automated collection, where your setup and payment provider support recurring payments. GoCardless lists recurring direct debit payments on its Donorfit integration page; for other providers, please confirm availability for your account with our team.",
+      "category": "Payments & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/recurring-management",
+        "label": "Recurring payments"
+      }
+    },
+    {
+      "question": "Can we accept donations through Razorpay?",
+      "answer": "Yes. Donorfit integrates with Razorpay, a payment gateway headquartered in Bengaluru that primarily operates in India. It offers credit and debit cards, UPI, netbanking and wallets. To connect it, you need a Razorpay account for your organisation, verified with Razorpay, and administrator access to the Razorpay dashboard.",
+      "category": "Payments & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/integrations/razorpay",
+        "label": "Razorpay integration"
+      }
+    },
+    {
+      "question": "Can organisations that collect donations in India use Donorfit?",
+      "answer": "Organisations that collect donations in India can connect Razorpay, which offers payment methods widely used there, such as UPI, netbanking, cards and wallets. Which methods are available depends on your Razorpay account. Organisations pay no platform fee and no transaction fees to Donorfit. Contact our team to check your setup.",
+      "category": "Payments & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/integrations/razorpay",
+        "label": "Razorpay integration"
+      }
+    },
+    {
+      "question": "Can we accept donations through Payrexx?",
+      "answer": "Yes. Donorfit integrates with Payrexx, a payment service provider focused on Switzerland. It offers TWINT and PostFinance as well as Visa, Mastercard and American Express cards, and pays out in Swiss francs or euros depending on your account settings. To connect it, you need a Payrexx account for your organisation, verified with Payrexx.",
+      "category": "Payments & Banking",
+      "categoryKey": "payments",
+      "link": {
+        "to": "/integrations/payrexx",
+        "label": "Payrexx integration"
+      }
     }
   ],
   "categories": {

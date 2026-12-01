@@ -11,6 +11,7 @@ import waterwellImg from '../../assets/images/hero/waterwell.jpg';
 import qurbaniImg from '../../assets/images/hero/qurbani.jpg';
 import schoolImg from '../../assets/images/hero/school.jpg';
 import moneypoolImg from '../../assets/images/hero/moneypool.jpg';
+import { registerFaqs } from '../../seo/faqSchema.ts';
 
 export const PRODUCT_ICONS: Record<ProductSlug, LucideIcon> = {
   membership: IdCard,
@@ -378,6 +379,7 @@ export function FAQ({ p, title }: { p: ProductPageContent; title?: string }) {
   const t = useT('products');
   const tc = useT('common');
   const id = `${p.slug}-faq-title`;
+  registerFaqs(p.faqs);
   return (
     <PSection labelledBy={id}>
       <div className={`${CONTAINER} grid gap-12 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-20`}>

@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Linkedin, Facebook, Twitter, MessageCircle, Mail, Link as LinkIcon, Check } from 'lucide-react';
 import { useModal } from '../context/ModalContext.tsx';
 import { useI18n, useT, useFormat } from '../i18n/index.tsx';
@@ -10,22 +10,7 @@ import { APP_SIGNUP_URL, NEW_TAB } from '../data/links.ts';
 
 const SITE = 'https://donorfit.com';
 
-/** schema.org Article data for the post (also written into the prerendered HTML by scripts/prerender-routes.mjs). */
-function articleJsonLd(post: LocalizedPost, url: string, author: string) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: post.title,
-    description: post.metaDescription ?? post.excerpt,
-    image: post.image ? [new URL(post.image, SITE).href] : undefined,
-    datePublished: post.publishedDate,
-    dateModified: post.updatedDate ?? post.publishedDate,
-    inLanguage: post.lang,
-    mainEntityOfPage: url,
-    author: { '@type': 'Organization', name: author },
-    publisher: { '@type': 'Organization', name: 'Donorfit', '@id': `${SITE}/#organization` },
-  };
-}
+// schema.org BlogPosting data for each article is written into the prerendered HTML by scripts/prerender-routes.mjs.
 
 function ShareLinks({ post, url }: { post: LocalizedPost; url: string }) {
   const t = useT('blog');
@@ -94,18 +79,6 @@ export default function BlogPostPage({ slug }: { slug: string }) {
   const blocks = useMemo(() => (post ? parseBody(post.body) : []), [post]);
   const url = `${SITE}${localize(blogRoute(slug))}`;
   const author = post?.author ?? t('ui.post.defaultAuthor');
-
-  // Article structured data for search engines.
-  useEffect(() => {
-    if (!post) return;
-    const el = document.createElement('script');
-    el.type = 'application/ld+json';
-    el.id = 'article-jsonld';
-    el.text = JSON.stringify(articleJsonLd(post, url, author));
-    document.getElementById('article-jsonld')?.remove();
-    document.head.appendChild(el);
-    return () => el.remove();
-  }, [post, url, author]);
 
   if (!post) {
     return (

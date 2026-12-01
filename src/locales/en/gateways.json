@@ -18,8 +18,8 @@
     ],
     "facts": [
       {
-        "title": "5 payment gateway integrations",
-        "text": "Stripe, PayPal, GoCardless, Mollie and Micropayment."
+        "title": "7 payment gateway integrations",
+        "text": "Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay."
       },
       {
         "title": "Cards, wallets, direct debit and more",
@@ -43,7 +43,9 @@
       "paypal": "One of the most widely used online payment services. Supporters log in to their PayPal account and confirm the payment without entering card details.",
       "gocardless": "A specialist in bank payments by direct debit, including SEPA and UK Bacs. Well suited to regular giving, membership fees and sponsorships.",
       "mollie": "A payment provider headquartered in Amsterdam, offering cards and popular local European payment methods such as iDEAL and Bancontact.",
-      "micropayment": "A payment service provider based in Germany, offering payment methods many donors in Germany know, such as direct debit, card payments and prepayment."
+      "micropayment": "A payment service provider based in Germany, offering payment methods many donors in Germany know, such as direct debit, card payments and prepayment.",
+      "payrexx": "A payment service provider focused on Switzerland, offering TWINT and PostFinance alongside cards from Visa, Mastercard and American Express.",
+      "razorpay": "A payment gateway headquartered in Bengaluru that primarily operates in India, offering cards, UPI, netbanking and wallets."
     },
     "note": "The lists show what each provider offers. Which payment methods, countries and currencies are available to your organisation depends on the provider, your account with them and your settings."
   },
@@ -171,7 +173,7 @@
     "items": [
       {
         "title": "Multiple payment provider options",
-        "text": "Choose from five integrated payment gateways instead of being tied to one."
+        "text": "Choose from seven integrated payment gateways instead of being tied to one."
       },
       {
         "title": "Convenient choices for donors",
@@ -221,7 +223,7 @@
     "items": [
       {
         "question": "What payment gateways does Donorfit support?",
-        "answer": "Donorfit integrates with five payment gateways: Stripe, PayPal, GoCardless, Mollie and Micropayment. Each has its own integration page describing the payment methods it offers and what you need before connecting it."
+        "answer": "Donorfit integrates with seven payment gateways: Stripe, PayPal, GoCardless, Mollie, Micropayment, Payrexx and Razorpay. Each has its own integration page describing the payment methods it offers and what you need before connecting it."
       },
       {
         "question": "Does Donorfit offer multiple payment gateway integrations?",
