@@ -112,7 +112,7 @@ export default function MembershipPage() {
           </div>
           <div className="relative px-2 sm:px-8">
             <div className="overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-40px_rgb(0_24_64/0.6)]">
-              <img src={photo.src} alt={photo.alt} width={1600} height={1067} fetchPriority="high" className="aspect-[4/3] w-full object-cover" style={{ objectPosition: photo.pos }} />
+              <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 1024px) 50vw, 100vw" alt={photo.alt} width={1600} height={1067} fetchPriority="high" className="aspect-[4/3] w-full object-cover" style={{ objectPosition: photo.pos }} />
             </div>
             {/* Membership card illustration */}
             <div

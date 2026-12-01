@@ -1,6 +1,6 @@
 import React from 'react';
-import logoSrc from '../assets/brand/donorfit-logo-web.png';
-import iconSrc from '../assets/brand/donorfit-icon.png';
+import logoSrc from '../assets/brand/donorfit-logo-web.webp';
+import iconSrc from '../assets/brand/donorfit-icon.webp';
 
 /**
  * Official Donorfit brand logo.

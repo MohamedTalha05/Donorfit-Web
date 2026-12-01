@@ -4,11 +4,11 @@ import { PRODUCT_DETAILS, type ProductText } from '../data/productDetails.ts';
 import { useT, useTx } from '../i18n/index.tsx';
 import ProductMockup from '../components/ProductMockup.tsx';
 import RealtimeAppGraphic from '../components/RealtimeAppGraphic.tsx';
-import sponsorshipImg from '../assets/images/sponsorship_community_1793444726701.jpg';
-import foodReliefImg from '../assets/images/community_food_relief_aid_1793682091868.jpg';
-import galaImg from '../assets/images/nonprofit_gala_fundraising_1793682093614.jpg';
-import platformImg from '../assets/images/saas_hero_fundraising_platform_1793682092168.jpg';
-import teamImg from '../assets/images/donor_relationships_1793444728253.jpg';
+import sponsorshipImg from '../assets/images/sponsorship_community_1793444726701.webp';
+import foodReliefImg from '../assets/images/community_food_relief_aid_1793682091868.webp';
+import galaImg from '../assets/images/nonprofit_gala_fundraising_1793682093614.webp';
+import platformImg from '../assets/images/saas_hero_fundraising_platform_1793682092168.webp';
+import teamImg from '../assets/images/donor_relationships_1793444728253.webp';
 import { 
   ArrowRight, 
   CheckCircle2, 

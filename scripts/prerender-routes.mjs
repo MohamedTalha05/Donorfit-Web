@@ -281,6 +281,10 @@ if (blogUrls.length) {
   fs.writeFileSync(path.join(dist, 'sitemap.xml'), sitemap.replace('</urlset>', `${entries.join('\n')}\n</urlset>`));
 }
 
+// One identical inline script on every redirect page: it goes to the canonical URL's path and keeps query and
+// hash. Being identical, it is allowed by a single hash in the Content-Security-Policy (see docs/security-headers.md).
+const REDIRECT_SCRIPT = `<script>location.replace(new URL(document.querySelector('link[rel="canonical"]').href).pathname + location.search + location.hash);</script>`;
+
 // Retired URLs (src/data/redirects.ts): GitHub Pages cannot send 301s, so each old URL gets a tiny
 // page with a canonical link to the new URL, an instant meta refresh and a JS fallback. Search engines
 // treat this as a permanent redirect; visitors land on the new page with query and hash kept.
@@ -300,7 +304,7 @@ for (const [from, to] of Object.entries(LEGACY_ROUTE_REDIRECTS)) {
     <link rel="canonical" href="${target}" />
     <meta name="robots" content="noindex, follow" />
     <meta http-equiv="refresh" content="0; url=${target}" />
-    <script>location.replace(${JSON.stringify(localize(to, lang))} + location.search + location.hash);</script>
+    ${REDIRECT_SCRIPT}
   </head>
   <body>
     <p><a href="${target}">${target}</a></p>
@@ -330,7 +334,7 @@ console.log(`prerender-routes: wrote ${redirects} redirect pages for retired URL
     <link rel="canonical" href="${target}" />
     <meta name="robots" content="noindex, follow" />
     <meta http-equiv="refresh" content="0; url=${target}" />
-    <script>location.replace("/" + location.search + location.hash);</script>
+    ${REDIRECT_SCRIPT}
   </head>
   <body>
     <p><a href="${target}">${target}</a></p>

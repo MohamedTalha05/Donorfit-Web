@@ -1,11 +1,11 @@
 import stripeLogo from '../assets/integrations/stripe.svg';
-import paypalLogo from '../assets/integrations/paypal.png';
+import paypalLogo from '../assets/integrations/paypal.webp';
 import gocardlessLogo from '../assets/integrations/gocardless.svg';
 import micropaymentLogo from '../assets/integrations/micropayment.svg';
-import mollieLogo from '../assets/integrations/mollie.png';
-import payrexxLogo from '../assets/integrations/payrexx.png';
-import razorpayLogo from '../assets/integrations/razorpay.png';
-import brevoLogo from '../assets/integrations/brevo.png';
+import mollieLogo from '../assets/integrations/mollie.webp';
+import payrexxLogo from '../assets/integrations/payrexx.webp';
+import razorpayLogo from '../assets/integrations/razorpay.webp';
+import brevoLogo from '../assets/integrations/brevo.webp';
 import mailchimpLogo from '../assets/integrations/mailchimp.svg';
 
 export type IntegrationCategory = 'payments' | 'email';

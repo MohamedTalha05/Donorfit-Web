@@ -9,20 +9,20 @@
  * `w`/`h` are the pixel size of the file and are used to size every logo to
  * the same visual weight while keeping its original proportions.
  */
-import majeedia from '../assets/customers/majeedia-trust.png';
-import haysen from '../assets/customers/haysen-europe.png';
-import hilal from '../assets/customers/hilal-i-ummah.png';
-import roadToJannah from '../assets/customers/road-to-jannah.png';
-import wefa from '../assets/customers/wefa-swiss.png';
-import umut from '../assets/customers/umut-ev.png';
-import ditib from '../assets/customers/ditib-hessen.png';
-import waisenkinder from '../assets/customers/waisenkinder-bangladesch.png';
-import humanRelief from '../assets/customers/human-relief.png';
-import ihed from '../assets/customers/ihed.png';
-import tuisa from '../assets/customers/tuisa-hilft.png';
-import hilfeOhneGrenzen from '../assets/customers/hilfe-ohne-grenzen.png';
-import iha from '../assets/customers/iha.png';
-import teebah from '../assets/customers/teebah-foundation.png';
+import majeedia from '../assets/customers/majeedia-trust.webp';
+import haysen from '../assets/customers/haysen-europe.webp';
+import hilal from '../assets/customers/hilal-i-ummah.webp';
+import roadToJannah from '../assets/customers/road-to-jannah.webp';
+import wefa from '../assets/customers/wefa-swiss.webp';
+import umut from '../assets/customers/umut-ev.webp';
+import ditib from '../assets/customers/ditib-hessen.webp';
+import waisenkinder from '../assets/customers/waisenkinder-bangladesch.webp';
+import humanRelief from '../assets/customers/human-relief.webp';
+import ihed from '../assets/customers/ihed.webp';
+import tuisa from '../assets/customers/tuisa-hilft.webp';
+import hilfeOhneGrenzen from '../assets/customers/hilfe-ohne-grenzen.webp';
+import iha from '../assets/customers/iha.webp';
+import teebah from '../assets/customers/teebah-foundation.webp';
 
 export interface CustomerLogo {
   id: string;

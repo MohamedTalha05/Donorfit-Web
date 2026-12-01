@@ -7,14 +7,14 @@ import { CONTAINER, PRODUCT_ICONS, PRODUCT_PHOTOS } from '../components/product/
 import { PRODUCT_META, PRODUCT_ORDER, isHiddenProduct } from '../data/productPages.ts';
 
 /* Every photo appears once on the page (Pexels/Unsplash, see the CREDITS.md next to each file). */
-import volunteersImg from '../assets/images/sections/campaign-winter.jpg';
-import classroomImg from '../assets/images/sections/campaign-classroom.jpg';
-import readingImg from '../assets/images/sections/solution-charities.jpg';
-import meetingImg from '../assets/images/sections/solution-trust.jpg';
-import communityEventImg from '../assets/images/sections/campaign-food.jpg';
-import masjidImg from '../assets/images/sections/solution-masjid.jpg';
-import aidImg from '../assets/images/sections/solution-ngo.jpg';
-import textbooksImg from '../assets/images/sections/cta-community.jpg';
+import volunteersImg from '../assets/images/sections/campaign-winter.webp';
+import classroomImg from '../assets/images/sections/campaign-classroom.webp';
+import readingImg from '../assets/images/sections/solution-charities.webp';
+import meetingImg from '../assets/images/sections/solution-trust.webp';
+import communityEventImg from '../assets/images/sections/campaign-food.webp';
+import masjidImg from '../assets/images/sections/solution-masjid.webp';
+import aidImg from '../assets/images/sections/solution-ngo.webp';
+import textbooksImg from '../assets/images/sections/cta-community.webp';
 
 import CustomerLogoSection from '../components/social/CustomerLogoSection.tsx';
 import GeneralTestimonialSection from '../components/social/GeneralTestimonialSection.tsx';
@@ -204,6 +204,8 @@ export default function AboutPage() {
                     <div className="relative h-40 overflow-hidden">
                       <img
                         src={photo.src}
+                        srcSet={photo.srcSet}
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                         alt=""
                         width={600}
                         height={400}

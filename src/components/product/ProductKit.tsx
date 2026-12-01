@@ -5,12 +5,18 @@ import HomeLink from '../home/HomeLink.tsx';
 import { useT, useTx } from '../../i18n/index.tsx';
 import { PRODUCT_META, visibleRelated, type ProductPageContent, type ProductPageText, type ProductSlug } from '../../data/productPages.ts';
 
-import membershipImg from '../../assets/images/hero/membership.jpg';
-import sponsorshipImg from '../../assets/images/hero/sponsorship.jpg';
-import waterwellImg from '../../assets/images/hero/waterwell.jpg';
-import qurbaniImg from '../../assets/images/hero/qurbani.jpg';
-import schoolImg from '../../assets/images/hero/school.jpg';
-import moneypoolImg from '../../assets/images/hero/moneypool.jpg';
+import membershipImg from '../../assets/images/hero/membership.webp';
+import sponsorshipImg from '../../assets/images/hero/sponsorship.webp';
+import waterwellImg from '../../assets/images/hero/waterwell.webp';
+import qurbaniImg from '../../assets/images/hero/qurbani.webp';
+import schoolImg from '../../assets/images/hero/school.webp';
+import moneypoolImg from '../../assets/images/hero/moneypool.webp';
+import membershipSmall from '../../assets/images/hero/membership-800w.webp';
+import sponsorshipSmall from '../../assets/images/hero/sponsorship-800w.webp';
+import waterwellSmall from '../../assets/images/hero/waterwell-800w.webp';
+import qurbaniSmall from '../../assets/images/hero/qurbani-800w.webp';
+import schoolSmall from '../../assets/images/hero/school-800w.webp';
+import moneypoolSmall from '../../assets/images/hero/moneypool-800w.webp';
 import { registerFaqs } from '../../seo/faqSchema.ts';
 
 export const PRODUCT_ICONS: Record<ProductSlug, LucideIcon> = {
@@ -22,14 +28,20 @@ export const PRODUCT_ICONS: Record<ProductSlug, LucideIcon> = {
   'money-pool': PiggyBank,
 };
 
-/** Product photos; the alt text lives in products:photos.<slug> (see useProductPhoto). */
-export const PRODUCT_PHOTOS: Record<ProductSlug, { src: string; pos?: string }> = {
-  membership: { src: membershipImg, pos: '50% 60%' },
-  sponsorship: { src: sponsorshipImg, pos: '55% 45%' },
-  'water-well': { src: waterwellImg, pos: '45% 50%' },
-  qurbani: { src: qurbaniImg, pos: '60% 55%' },
-  'school-management': { src: schoolImg, pos: '50% 40%' },
-  'money-pool': { src: moneypoolImg, pos: '45% 30%' },
+/** A photo in two widths: src is the 800px version (phones, small slots); srcSet adds the full 1600px one. */
+const responsive = (small: string, full: string) => ({ src: small, srcSet: `${small} 800w, ${full} 1600w` });
+
+/**
+ * Product photos; the alt text lives in products:photos.<slug> (see useProductPhoto).
+ * Pass srcSet with a sizes value that matches the layout, so browsers pick the right width.
+ */
+export const PRODUCT_PHOTOS: Record<ProductSlug, { src: string; srcSet: string; pos?: string }> = {
+  membership: { ...responsive(membershipSmall, membershipImg), pos: '50% 60%' },
+  sponsorship: { ...responsive(sponsorshipSmall, sponsorshipImg), pos: '55% 45%' },
+  'water-well': { ...responsive(waterwellSmall, waterwellImg), pos: '45% 50%' },
+  qurbani: { ...responsive(qurbaniSmall, qurbaniImg), pos: '60% 55%' },
+  'school-management': { ...responsive(schoolSmall, schoolImg), pos: '50% 40%' },
+  'money-pool': { ...responsive(moneypoolSmall, moneypoolImg), pos: '45% 30%' },
 };
 
 /** Product page structure merged with its translated text (products:pages.<slug>). */
@@ -435,6 +447,8 @@ export function Related({ p }: { p: ProductPageContent }) {
                   <div className="relative h-36 overflow-hidden">
                     <img
                       src={photo.src}
+                      srcSet={photo.srcSet}
+                      sizes="(min-width: 768px) 33vw, 100vw"
                       alt=""
                       width={600}
                       height={400}

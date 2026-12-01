@@ -106,6 +106,8 @@ export default function MoneyPoolPage() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-40px_rgb(0_24_64/0.6)]">
               <img
                 src={hero.src}
+                srcSet={hero.srcSet}
+                sizes="(min-width: 512px) 512px, 100vw"
                 alt={hero.alt}
                 width={1600}
                 height={1067}

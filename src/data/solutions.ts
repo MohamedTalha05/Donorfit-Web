@@ -12,14 +12,14 @@
 import { HandHeart, Gift, Landmark, HandHelping, UsersRound, Earth, type LucideIcon } from 'lucide-react';
 import type { ProductSlug } from './productPages.ts';
 
-import ngoImg from '../assets/images/sections/solution-ngo.jpg';
-import charityImg from '../assets/images/sections/campaign-winter.jpg';
-import foundationImg from '../assets/images/sections/solution-trust.jpg';
-import sponsorshipImg from '../assets/images/sections/solution-charities.jpg';
-import membershipImg from '../assets/images/hero/membership.jpg';
-import waterwellImg from '../assets/images/hero/waterwell.jpg';
-import foodImg from '../assets/images/sections/campaign-food.jpg';
-import cattleImg from '../assets/images/qurbani/eid-cattle-market.jpg';
+import ngoImg from '../assets/images/sections/solution-ngo.webp';
+import charityImg from '../assets/images/sections/campaign-winter.webp';
+import foundationImg from '../assets/images/sections/solution-trust.webp';
+import sponsorshipImg from '../assets/images/sections/solution-charities.webp';
+import membershipImg from '../assets/images/hero/membership.webp';
+import waterwellImg from '../assets/images/hero/waterwell.webp';
+import foodImg from '../assets/images/sections/campaign-food.webp';
+import cattleImg from '../assets/images/qurbani/eid-cattle-market.webp';
 
 export type SolutionSlug =
   | 'for-ngos'

@@ -3,11 +3,11 @@ import azureLogo from '../assets/partners/microsoft-azure.svg';
 import awsLogo from '../assets/partners/aws.svg';
 import stripeLogo from '../assets/integrations/stripe.svg';
 import gocardlessLogo from '../assets/integrations/gocardless.svg';
-import mollieLogo from '../assets/integrations/mollie.png';
-import paypalLogo from '../assets/integrations/paypal.png';
+import mollieLogo from '../assets/integrations/mollie.webp';
+import paypalLogo from '../assets/integrations/paypal.webp';
 import micropaymentLogo from '../assets/integrations/micropayment.svg';
-import payrexxLogo from '../assets/integrations/payrexx.png';
-import razorpayLogo from '../assets/integrations/razorpay.png';
+import payrexxLogo from '../assets/integrations/payrexx.webp';
+import razorpayLogo from '../assets/integrations/razorpay.webp';
 
 /**
  * Partner logos shown across the site (Home, Partners, Payment Gateways, product pages).

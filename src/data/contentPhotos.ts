@@ -12,7 +12,7 @@ import donationsHandover from '../assets/images/content/donations-handover.webp'
 import donorPhoneCall from '../assets/images/content/donor-phone-call.webp';
 import reportingCharts from '../assets/images/content/reporting-charts.webp';
 import paymentsOnline from '../assets/images/content/payments-online.webp';
-import recurring from '../assets/images/sections/recurring.jpg';
+import recurring from '../assets/images/sections/recurring.webp';
 
 export interface ContentPhotoData {
   src: string;

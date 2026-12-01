@@ -19,10 +19,10 @@ import { useFormat, useT } from '../../i18n/index.tsx';
 import HomeLink from '../../components/home/HomeLink.tsx';
 import { PRODUCT_META, type ProductSlug } from '../../data/productPages.ts';
 import { SOLUTION_PHOTOS, type SolutionText } from '../../data/solutions.ts';
-import classroomImg from '../../assets/images/sections/campaign-classroom.jpg';
-import medicalImg from '../../assets/images/medical_aid_clinic_care_1793682092589.jpg';
-import waterImg from '../../assets/images/hero/waterwell.jpg';
-import communityImg from '../../assets/images/sections/campaign-food.jpg';
+import classroomImg from '../../assets/images/sections/campaign-classroom.webp';
+import medicalImg from '../../assets/images/medical_aid_clinic_care_1793682092589.webp';
+import waterImg from '../../assets/images/hero/waterwell.webp';
+import communityImg from '../../assets/images/sections/campaign-food.webp';
 import {
   CONTAINER,
   PSection,

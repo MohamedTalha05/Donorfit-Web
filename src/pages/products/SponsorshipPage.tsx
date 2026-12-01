@@ -52,7 +52,7 @@ export default function SponsorshipPage() {
         </div>
         <div className={`${CONTAINER} relative mt-16`}>
           <div className="overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-40px_rgb(0_24_64/0.6)]">
-            <img src={photo.src} alt={photo.alt} width={1600} height={1200} fetchPriority="high" className="h-72 w-full object-cover sm:h-[26rem]" style={{ objectPosition: '55% 40%' }} />
+            <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 1280px) 1200px, 100vw" alt={photo.alt} width={1600} height={1200} fetchPriority="high" className="h-72 w-full object-cover sm:h-[26rem]" style={{ objectPosition: '55% 40%' }} />
           </div>
           {/* sponsor ↔ student link */}
           <div aria-hidden="true" className="relative mx-auto -mt-14 flex max-w-3xl flex-col items-stretch gap-3 px-4 sm:flex-row sm:items-center sm:gap-0">

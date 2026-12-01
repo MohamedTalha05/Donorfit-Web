@@ -39,6 +39,8 @@ export default function WaterWellPage() {
       <section aria-labelledby="ww-hero" className="relative isolate flex min-h-[38rem] items-end overflow-hidden text-white sm:min-h-[44rem]">
         <img
           src={photo.src}
+          srcSet={photo.srcSet}
+          sizes="100vw"
           alt={photo.alt}
           width={1600}
           height={1067}

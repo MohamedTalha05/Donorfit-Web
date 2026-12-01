@@ -23,7 +23,7 @@
  *   - item                   → bullet list (one item per line)
  *   1. item                  → numbered list
  *   > text                   → highlighted note
- *   ![Alt text](sections/campaign-food.jpg)   → image from src/assets/images, on its own line
+ *   ![Alt text](sections/campaign-food.webp)   → image from src/assets/images, on its own line
  *   **bold**, [link text](/pricing) or [link](https://example.org) inside paragraphs
  * Separate blocks with an empty line.
  *
@@ -74,7 +74,7 @@ export interface BlogPostEntry {
   publishedDate: string;
   /** Optional YYYY-MM-DD for meaningful updates. */
   updatedDate?: string;
-  /** Path inside src/assets/images, e.g. 'sections/campaign-winter.jpg'. */
+  /** Path inside src/assets/images, e.g. 'sections/campaign-winter.webp'. */
   featuredImage: string;
   /** Shown as the large featured article on the blog page (the newest flagged post wins). */
   featured?: boolean;
@@ -90,7 +90,7 @@ export const BLOG_POSTS: BlogPostEntry[] = [
     slug: 'plan-a-fundraising-campaign-supporters-can-follow',
     category: 'fundraising',
     publishedDate: '2026-11-12',
-    featuredImage: 'sections/campaign-winter.jpg',
+    featuredImage: 'sections/campaign-winter.webp',
     featured: true,
     related: ['writing-project-updates-donors-read', 'preparing-your-qurbani-campaign'],
     en: {
@@ -123,7 +123,7 @@ Keep the breakdown honest and simple. If some costs are estimates, say so.
 
 A deadline gives the campaign a natural rhythm: a launch, a middle phase and a final push. It also tells supporters when they can expect to hear about the result. Choose a date that fits the need. A seasonal appeal should close before the season starts.
 
-![Volunteers sorting donated clothes and smiling together](hero/moneypool.jpg)
+![Volunteers sorting donated clothes and smiling together](hero/moneypool.webp)
 
 ## Decide how people will give
 
@@ -176,7 +176,7 @@ Halten Sie die Aufschlüsselung ehrlich und einfach. Wenn manche Kosten geschät
 
 Eine Frist gibt der Kampagne einen natürlichen Rhythmus: einen Start, eine mittlere Phase und einen Schlussspurt. Sie zeigt Unterstützer:innen außerdem, wann sie mit einer Nachricht über das Ergebnis rechnen können. Wählen Sie ein Datum, das zum Bedarf passt. Ein saisonaler Spendenaufruf sollte enden, bevor die Saison beginnt.
 
-![Ehrenamtliche sortieren gespendete Kleidung und lächeln gemeinsam](hero/moneypool.jpg)
+![Ehrenamtliche sortieren gespendete Kleidung und lächeln gemeinsam](hero/moneypool.webp)
 
 ## Festlegen, wie Menschen spenden
 
@@ -204,7 +204,7 @@ Schließen Sie die Kampagne, wenn sie endet, danken Sie allen, die beigetragen h
     slug: 'bring-donor-member-and-sponsor-records-together',
     category: 'nonprofitManagement',
     publishedDate: '2026-11-10',
-    featuredImage: 'sections/solution-trust.jpg',
+    featuredImage: 'sections/solution-trust.webp',
     related: ['renewal-season-without-the-paperwork', 'protecting-beneficiaries-in-sponsorship-programmes'],
     en: {
       title: 'Bringing donor, member and sponsor records into one place',
@@ -315,7 +315,7 @@ Sie müssen nicht alles auf einmal umstellen. Viele Organisationen beginnen mit 
     slug: 'donation-form-on-your-website-checklist',
     category: 'digitalDonations',
     publishedDate: '2026-11-06',
-    featuredImage: 'sections/donate-online.jpg',
+    featuredImage: 'sections/donate-online.webp',
     related: ['how-donorfit-pricing-works', 'plan-a-fundraising-campaign-supporters-can-follow'],
     en: {
       title: 'Adding a donation form to your website: a practical checklist',
@@ -428,7 +428,7 @@ Sehen Sie sich Ihr Formular regelmäßig an. Wenn Unterstützer:innen sich oft m
     slug: 'writing-project-updates-donors-read',
     category: 'charityImpact',
     publishedDate: '2026-11-03',
-    featuredImage: 'hero/waterwell.jpg',
+    featuredImage: 'hero/waterwell.webp',
     related: ['plan-a-fundraising-campaign-supporters-can-follow', 'protecting-beneficiaries-in-sponsorship-programmes'],
     en: {
       title: 'Telling donors what happened: writing project updates people read',
@@ -460,7 +460,7 @@ Use the same structure every time. It makes updates faster to write and easier t
 
 Many projects move through natural stages. A water well, for example, goes from survey to drilling, installation and handover. Each stage is a good moment for an update. In Donorfit [Water for All](/water-for-all), every well has its own campaign page where you can post updates as it moves through these stages.
 
-![Volunteers packing food parcels at a community event](sections/campaign-food.jpg)
+![Volunteers packing food parcels at a community event](sections/campaign-food.webp)
 
 ## Photos and dignity
 
@@ -510,7 +510,7 @@ Verwenden Sie jedes Mal dieselbe Struktur. So schreiben sich Updates schneller u
 
 Viele Projekte durchlaufen natürliche Phasen. Ein Brunnen zum Beispiel geht von der Standortprüfung über die Bohrung und die Installation bis zur Übergabe. Jede Phase ist ein guter Anlass für ein Update. In Donorfit [Wasser für alle](/water-for-all) hat jeder Brunnen eine eigene Kampagnenseite, auf der Sie Updates veröffentlichen können, während er diese Phasen durchläuft.
 
-![Ehrenamtliche packen Lebensmittelpakete bei einer Gemeinschaftsveranstaltung](sections/campaign-food.jpg)
+![Ehrenamtliche packen Lebensmittelpakete bei einer Gemeinschaftsveranstaltung](sections/campaign-food.webp)
 
 ## Fotos und Würde
 
@@ -535,7 +535,7 @@ Das letzte Update ist das wichtigste. Teilen Sie das Ergebnis, danken Sie den Un
     slug: 'protecting-beneficiaries-in-sponsorship-programmes',
     category: 'sponsorship',
     publishedDate: '2026-10-27',
-    featuredImage: 'hero/sponsorship.jpg',
+    featuredImage: 'hero/sponsorship.webp',
     related: ['writing-project-updates-donors-read', 'bring-donor-member-and-sponsor-records-together'],
     en: {
       title: 'Protecting beneficiaries in sponsorship programmes: privacy basics',
@@ -636,7 +636,7 @@ Regeln zu Datenschutz und Kinderschutz unterscheiden sich je nach Land und Art d
     slug: 'renewal-season-without-the-paperwork',
     category: 'membershipManagement',
     publishedDate: '2026-10-20',
-    featuredImage: 'hero/membership.jpg',
+    featuredImage: 'hero/membership.webp',
     related: ['bring-donor-member-and-sponsor-records-together', 'how-donorfit-pricing-works'],
     en: {
       title: 'Preparing for renewal season without the paperwork',
@@ -733,7 +733,7 @@ Notieren Sie nach den Verlängerungen, was am meisten Zeit gekostet hat und wona
     slug: 'how-donorfit-pricing-works',
     category: 'donorfitUpdates',
     publishedDate: '2026-10-13',
-    featuredImage: 'sections/recurring.jpg',
+    featuredImage: 'sections/recurring.webp',
     related: ['donation-form-on-your-website-checklist', 'plan-a-fundraising-campaign-supporters-can-follow'],
     en: {
       title: 'Donorfit is free to use: 0% platform fees and 0% transaction fees',
@@ -820,7 +820,7 @@ Welcher Anbieter am besten passt, hängt von den Zahlungsarten ab, die Ihre Unte
     slug: 'preparing-your-qurbani-campaign',
     category: 'fundraising',
     publishedDate: '2026-10-06',
-    featuredImage: 'qurbani/eid-cattle-market.jpg',
+    featuredImage: 'qurbani/eid-cattle-market.webp',
     related: ['plan-a-fundraising-campaign-supporters-can-follow', 'writing-project-updates-donors-read'],
     en: {
       title: 'Preparing your Qurbani campaign: what to organise before Eid al-Adha',
@@ -851,7 +851,7 @@ Each contribution comes with details your team needs to carry out the Qurbani co
 
 When orders arrive by phone, email and paper forms, it is easy to lose track during the busiest weeks. A single online Qurbani page helps keep everything together. With Donorfit [Qurbani](/qurbani), donors can choose from the animals and shares you have configured and contribute online, while your team can follow payments and see how many contributions each option has received.
 
-![A decorated cow before Eid al-Adha](qurbani/decorated-cow.jpg)
+![A decorated cow before Eid al-Adha](qurbani/decorated-cow.webp)
 
 ## Plan your communication
 
@@ -897,7 +897,7 @@ Zu jedem Beitrag gehören Angaben, die Ihr Team braucht, um das Qurbani korrekt 
 
 Wenn Bestellungen per Telefon, E-Mail und Papierformular eingehen, verliert man in den arbeitsreichsten Wochen leicht den Überblick. Eine einzige Online-Qurbani-Seite hilft, alles zusammenzuhalten. Mit Donorfit [Qurbani](/qurbani) wählen Spender:innen aus den Tieren und Anteilen, die Sie eingerichtet haben, und leisten ihren Beitrag online, während Ihr Team Zahlungen verfolgen und sehen kann, wie viele Beiträge für jede Option eingegangen sind.
 
-![Eine geschmückte Kuh vor Eid al-Adha](qurbani/decorated-cow.jpg)
+![Eine geschmückte Kuh vor Eid al-Adha](qurbani/decorated-cow.webp)
 
 ## Die Kommunikation planen
 

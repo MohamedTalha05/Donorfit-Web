@@ -53,7 +53,7 @@ export default function SchoolManagementPage() {
           <div className="mt-14 grid items-stretch gap-5 lg:grid-cols-[1fr_17rem]">
             <SchoolPreview />
             <div className="hidden overflow-hidden rounded-2xl shadow-[0_40px_80px_-40px_rgb(0_24_64/0.6)] lg:block">
-              <img src={photo.src} alt={photo.alt} width={1600} height={1067} fetchPriority="high" className="h-full w-full object-cover" style={{ objectPosition: '62% 40%' }} />
+              <img src={photo.src} srcSet={photo.srcSet} sizes="17rem" alt={photo.alt} width={1600} height={1067} fetchPriority="high" className="h-full w-full object-cover" style={{ objectPosition: '62% 40%' }} />
             </div>
           </div>
           <ExampleNote />

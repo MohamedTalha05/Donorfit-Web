@@ -15,9 +15,9 @@ import {
   UsersRound,
 } from 'lucide-react';
 import { useT, useTx } from '../../i18n/index.tsx';
-import marketImg from '../../assets/images/qurbani/eid-cattle-market.jpg';
-import decoratedCowImg from '../../assets/images/qurbani/decorated-cow.jpg';
-import cattleRestingImg from '../../assets/images/qurbani/cattle-resting.jpg';
+import marketImg from '../../assets/images/qurbani/eid-cattle-market.webp';
+import decoratedCowImg from '../../assets/images/qurbani/decorated-cow.webp';
+import cattleRestingImg from '../../assets/images/qurbani/cattle-resting.webp';
 import {
   CONTAINER,
   PSection,

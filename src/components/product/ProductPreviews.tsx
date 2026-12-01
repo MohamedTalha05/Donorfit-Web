@@ -346,7 +346,7 @@ export function WaterWellPreview() {
     <Shell url="give.your-charity.org/wells/village-well" label={k('label')}>
       <div className="grid md:grid-cols-[1.1fr_1fr]">
         <div className="relative h-48 md:h-auto">
-          <img src={photo.src} alt="" width={800} height={533} loading="lazy" decoding="async" className="h-full w-full object-cover" style={{ objectPosition: photo.pos }} />
+          <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 768px) 50vw, 100vw" alt="" width={800} height={533} loading="lazy" decoding="async" className="h-full w-full object-cover" style={{ objectPosition: photo.pos }} />
         </div>
         <div className="space-y-5 p-5 sm:p-6">
           <div>

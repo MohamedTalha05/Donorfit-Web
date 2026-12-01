@@ -1,15 +1,15 @@
 /** Homepage section photography (sources in src/assets/images/sections/CREDITS.md). */
-import donateOnline from '../../assets/images/sections/donate-online.jpg';
-import recurring from '../../assets/images/sections/recurring.jpg';
-import campaignFood from '../../assets/images/sections/campaign-food.jpg';
-import campaignWinter from '../../assets/images/sections/campaign-winter.jpg';
-import campaignClassroom from '../../assets/images/sections/campaign-classroom.jpg';
-import payments from '../../assets/images/sections/payments.jpg';
-import solutionNgo from '../../assets/images/sections/solution-ngo.jpg';
-import solutionTrust from '../../assets/images/sections/solution-trust.jpg';
-import solutionMasjid from '../../assets/images/sections/solution-masjid.jpg';
-import solutionCharities from '../../assets/images/sections/solution-charities.jpg';
-import ctaCommunity from '../../assets/images/sections/cta-community.jpg';
+import donateOnline from '../../assets/images/sections/donate-online.webp';
+import recurring from '../../assets/images/sections/recurring.webp';
+import campaignFood from '../../assets/images/sections/campaign-food.webp';
+import campaignWinter from '../../assets/images/sections/campaign-winter.webp';
+import campaignClassroom from '../../assets/images/sections/campaign-classroom.webp';
+import payments from '../../assets/images/sections/payments.webp';
+import solutionNgo from '../../assets/images/sections/solution-ngo.webp';
+import solutionTrust from '../../assets/images/sections/solution-trust.webp';
+import solutionMasjid from '../../assets/images/sections/solution-masjid.webp';
+import solutionCharities from '../../assets/images/sections/solution-charities.webp';
+import ctaCommunity from '../../assets/images/sections/cta-community.webp';
 
 /** Alt texts are translated: see `home:photos.<key>` in src/locales/<lang>/home.json. */
 export interface SectionPhoto {

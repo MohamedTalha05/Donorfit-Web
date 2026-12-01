@@ -314,6 +314,8 @@ export function SolutionDetails({
                 <li key={d.slug} className="grid items-center gap-8 lg:grid-cols-2 lg:gap-16">
                   <img
                     src={photo.src}
+                    srcSet={photo.srcSet}
+                    sizes="(min-width: 1024px) 50vw, 100vw"
                     alt=""
                     width={800}
                     height={533}
@@ -348,7 +350,7 @@ export function SolutionDetails({
               return (
                 <li key={d.slug} className="flex flex-col overflow-hidden rounded-[1.5rem] border border-neutral-200 bg-white">
                   <div className="relative h-40 overflow-hidden">
-                    <img src={photo.src} alt="" width={600} height={400} loading="lazy" decoding="async" className="h-full w-full object-cover" style={{ objectPosition: photo.pos }} />
+                    <img src={photo.src} srcSet={photo.srcSet} sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" alt="" width={600} height={400} loading="lazy" decoding="async" className="h-full w-full object-cover" style={{ objectPosition: photo.pos }} />
                     <span className="absolute left-4 top-4 flex h-10 w-10 items-center justify-center rounded-xl bg-white text-brand-700 shadow-md">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>

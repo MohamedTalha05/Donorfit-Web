@@ -13,12 +13,18 @@ import {
 import { useT, useTx, useFormat } from '../../i18n/index.tsx';
 import { isHiddenProduct } from '../../data/productPages.ts';
 
-import membershipImg from '../../assets/images/hero/membership.jpg';
-import sponsorshipImg from '../../assets/images/hero/sponsorship.jpg';
-import waterwellImg from '../../assets/images/hero/waterwell.jpg';
-import qurbaniImg from '../../assets/images/hero/qurbani.jpg';
-import schoolImg from '../../assets/images/hero/school.jpg';
-import moneypoolImg from '../../assets/images/hero/moneypool.jpg';
+import membershipImg from '../../assets/images/hero/membership.webp';
+import sponsorshipImg from '../../assets/images/hero/sponsorship.webp';
+import waterwellImg from '../../assets/images/hero/waterwell.webp';
+import qurbaniImg from '../../assets/images/hero/qurbani.webp';
+import schoolImg from '../../assets/images/hero/school.webp';
+import moneypoolImg from '../../assets/images/hero/moneypool.webp';
+import membershipSmall from '../../assets/images/hero/membership-800w.webp';
+import sponsorshipSmall from '../../assets/images/hero/sponsorship-800w.webp';
+import waterwellSmall from '../../assets/images/hero/waterwell-800w.webp';
+import qurbaniSmall from '../../assets/images/hero/qurbani-800w.webp';
+import schoolSmall from '../../assets/images/hero/school-800w.webp';
+import moneypoolSmall from '../../assets/images/hero/moneypool-800w.webp';
 
 
 /* ------------------------------------------------------------------ */
@@ -352,6 +358,7 @@ const ALL_SLIDES = [
     key: 'membership',
     icon: IdCard,
     img: membershipImg,
+    small: membershipSmall,
     pos: '50% 60%',
     Cards: MembershipCards,
   },
@@ -359,6 +366,7 @@ const ALL_SLIDES = [
     key: 'sponsorship',
     icon: HeartHandshake,
     img: sponsorshipImg,
+    small: sponsorshipSmall,
     pos: '55% 50%',
     w: 1600,
     h: 1200,
@@ -368,6 +376,7 @@ const ALL_SLIDES = [
     key: 'waterwell',
     icon: Droplets,
     img: waterwellImg,
+    small: waterwellSmall,
     pos: '45% 50%',
     Cards: WaterWellCards,
   },
@@ -375,6 +384,7 @@ const ALL_SLIDES = [
     key: 'qurbani',
     icon: Moon,
     img: qurbaniImg,
+    small: qurbaniSmall,
     pos: '60% 55%',
     Cards: QurbaniCards,
   },
@@ -382,6 +392,7 @@ const ALL_SLIDES = [
     key: 'school',
     icon: GraduationCap,
     img: schoolImg,
+    small: schoolSmall,
     pos: '50% 45%',
     Cards: SchoolCards,
     /** Unlaunched: left out of the carousel while in HIDDEN_PRODUCTS. */
@@ -391,6 +402,7 @@ const ALL_SLIDES = [
     key: 'moneypool',
     icon: PiggyBank,
     img: moneypoolImg,
+    small: moneypoolSmall,
     pos: '45% 30%',
     Cards: MoneyPoolCards,
   },
@@ -682,7 +694,9 @@ export default function ProductShowcase() {
                   ref={(el) => {
                     imgRefs.current[i] = el;
                   }}
-                  src={sl.img}
+                  src={sl.small}
+                  srcSet={`${sl.small} 800w, ${sl.img} 1600w`}
+                  sizes="(min-width: 1280px) 1100px, 100vw"
                   alt={t(`showcase.slides.${sl.key}.alt`)}
                   width={sl.w ?? 1600}
                   height={sl.h ?? 1067}
