@@ -41,8 +41,8 @@ interface NavItem {
 
 /** The six Donorfit products (labels/descriptions come from the 'common' and 'products' namespaces). */
 const PRODUCT_NAV = [
-  { slug: 'membership', icon: IdCard, href: '/membership' },
   { slug: 'sponsorship', icon: HeartHandshake, href: '/sponsorship' },
+  { slug: 'membership', icon: IdCard, href: '/membership' },
   { slug: 'water-well', icon: Droplets, href: '/water-for-all' },
   { slug: 'qurbani', icon: Moon, href: '/qurbani' },
   { slug: 'school-management', icon: GraduationCap, href: '/school-management' },
