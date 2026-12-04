@@ -204,7 +204,7 @@ export default function PricingPage() {
               <div className="space-y-2 text-xs text-neutral-600 leading-relaxed border-t border-neutral-200/80 pt-5 mt-auto">
                 <p>
                   {t('pricing.plan.noteExclusiveBefore')}{' '}
-                  <a href={localize('/contact')} onClick={goContact} className="font-semibold text-emerald-700 underline underline-offset-2 hover:text-emerald-800">
+                  <a href="https://calendly.com/donorfit/30min" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-700 underline underline-offset-2 hover:text-emerald-800">
                     {t('pricing.plan.noteExclusiveLink')}
                   </a>
                   {t('pricing.plan.noteExclusiveAfter')}

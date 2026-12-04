@@ -263,20 +263,40 @@
       ],
       "faqs": [
         {
-          "question": "Können wir Einzel- und Sammelpatenschaften anbieten?",
-          "answer": "Ja. Donorfit unterstützt Einzelpatenschaften, Mitpatenschaften mit mehreren Pat:innen pro begünstigter Person sowie Patenschaften für Gemeinschaftsprojekte."
+          "question": "Was ist Donorfit und für wen ist es gedacht?",
+          "answer": "Donorfit ist ein CRM für NGOs, Stiftungen und Trusts, mit dem Sie Spender:innen, Pat:innen, Spenden und Berichte an einem Ort verwalten. Es richtet sich an Organisationen, die Patenschafts­programme, Spendenkampagnen oder regelmäßige Spenden betreuen."
         },
         {
-          "question": "Wie werden sensible Daten von Begünstigten geschützt?",
-          "answer": "Die Daten sind durch fein abgestufte, rollenbasierte Berechtigungen geschützt: Mitarbeiter:innen vor Ort und Administrator:innen sehen nur, was sie benötigen, und unbefugte Exporte werden verhindert."
+          "question": "Was unterscheidet Donorfit von einem allgemeinen CRM oder Excel?",
+          "answer": "Allgemeine CRMs sind nicht für Spenden­quittungen, Verknüpfungen zwischen Pat:innen und Begünstigten oder Compliance-Berichte gemacht – am Ende braucht es Umwege. Donorfit bringt all das mit, sodass Ihr Team weniger Zeit mit Tabellen verbringt und mehr Zeit für seine eigentliche Aufgabe hat."
         },
         {
-          "question": "Unterstützt Sponsorship die SEPA-Lastschrift?",
-          "answer": "Ja. Pat:innen können per SEPA-Lastschrift oder Karte zahlen – die Mandate werden für Sie verwaltet, fehlgeschlagene Zahlungen automatisch erneut eingezogen."
+          "question": "Lassen sich einmalige Spenden und laufende Patenschaften gleichermaßen abbilden?",
+          "answer": "Ja. Sie erfassen einmalige Spenden und richten monatliche, vierteljährliche oder jährliche Patenschaften mit automatischen Erinnerungen und Verlängerungen ein."
         },
         {
-          "question": "Wie erhalten Pat:innen Fortschritts­berichte?",
-          "answer": "Ihr Team versendet Lernerfolge, Fortschritts­berichte und Dankesnachrichten über ein sicheres digitales Portal."
+          "question": "Können wir mehrere Programme oder Kampagnen in einem Konto verwalten?",
+          "answer": "Ja. Legen Sie separate Programme, Kampagnen oder Projekte an und verfolgen Sie Spenden, Spender:innen und Berichte für jedes einzeln – oder sehen Sie alles gemeinsam."
+        },
+        {
+          "question": "Können wir Pat:innen einer bestimmten begünstigten Person zuordnen?",
+          "answer": "Ja. Sie ordnen jede Patenschaft einem Kind, einer Schülerin oder einem Schüler, einer Familie oder einem Projekt zu und behalten die gesamte Historie dieser Verbindung in einem Profil."
+        },
+        {
+          "question": "Können wir Pat:innen Neuigkeiten, Fotos und Fortschritts­berichte schicken?",
+          "answer": "Ja. Teilen Sie Neuigkeiten per E-Mail, WhatsApp oder SMS – einzeln oder an Gruppen von Pat:innen."
+        },
+        {
+          "question": "Werden Spendenhistorie und Kommunikation erfasst?",
+          "answer": "Jedes Spenderprofil zeigt Spenden, Quittungen, Nachrichten und Notizen, sodass alle in Ihrem Team ein Gespräch mit vollem Kontext fortsetzen können."
+        },
+        {
+          "question": "Können wir Spender:innen segmentieren?",
+          "answer": "Ja. Filtern Sie nach Spendenhöhe, Häufigkeit, Stadt oder Kampagne und nutzen Sie diese Segmente für gezielte Kampagnen."
+        },
+        {
+          "question": "Hilft Donorfit dabei, Spender:innen zu halten?",
+          "answer": "Ja. Es markiert inaktive oder abwanderungs­gefährdete Spender:innen und verschickt Verlängerungs­erinnerungen und Dankesnachrichten, damit Sie sich melden können, bevor Spender:innen abspringen."
         }
       ],
       "cta": {
@@ -772,7 +792,7 @@
     "faqTitle": "Fragen zu {{name}}",
     "faqSub": "Keine passende Antwort gefunden? Unser Team hilft Ihnen gern weiter.",
     "relatedTitle": "Passt gut zu",
-    "relatedSub": "Produkte, die Organisationen häufig zusammen mit {{name}} nutzen.",
+    "relatedSub": "Add-ons, die unsere Kund:innen häufig zusammen mit {{name}} nutzen.",
     "exampleNote": "Die Vorschau zeigt Beispieldaten.",
     "builtFor": "Entwickelt für"
   },

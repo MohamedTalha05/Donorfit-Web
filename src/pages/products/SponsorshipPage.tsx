@@ -21,7 +21,6 @@ import {
   useProductBadge,
 } from '../../components/product/ProductKit.tsx';
 import { SponsorshipPreview } from '../../components/product/ProductPreviews.tsx';
-import CustomerLogoSection from '../../components/social/CustomerLogoSection.tsx';
 import TestimonialSection from '../../components/social/TestimonialSection.tsx';
 
 import ContentPhoto from '../../components/ContentPhoto.tsx';
@@ -88,8 +87,6 @@ export default function SponsorshipPage() {
         </div>
       </PSection>
 
-      {/* Customer logos */}
-      <CustomerLogoSection id="spo-customers" compact />
       <ZeroFeeHighlight id="spo-fees" addon="sponsorship" className="!pt-0" />
       <PaymentPartners id="spo-payments" variant="compact" className="-mt-6 pb-16 sm:-mt-10 sm:pb-24" />
 

@@ -17,6 +17,7 @@ import waterwellSmall from '../../assets/images/hero/waterwell-800w.webp';
 import qurbaniSmall from '../../assets/images/hero/qurbani-800w.webp';
 import schoolSmall from '../../assets/images/hero/school-800w.webp';
 import moneypoolSmall from '../../assets/images/hero/moneypool-800w.webp';
+import relatedMembershipImg from '../../assets/images/content/membership-application-form.webp';
 import { registerFaqs } from '../../seo/faqSchema.ts';
 
 export const PRODUCT_ICONS: Record<ProductSlug, LucideIcon> = {
@@ -42,6 +43,11 @@ export const PRODUCT_PHOTOS: Record<ProductSlug, { src: string; srcSet: string; 
   qurbani: { ...responsive(qurbaniSmall, qurbaniImg), pos: '60% 55%' },
   'school-management': { ...responsive(schoolSmall, schoolImg), pos: '50% 40%' },
   'money-pool': { ...responsive(moneypoolSmall, moneypoolImg), pos: '45% 30%' },
+};
+
+/** Card photos for the "Works well with" section only; products not listed here use PRODUCT_PHOTOS. */
+const RELATED_PHOTOS: Partial<Record<ProductSlug, { src: string; srcSet?: string; pos?: string }>> = {
+  membership: { src: relatedMembershipImg, pos: '50% 0%' },
 };
 
 /** Product page structure merged with its translated text (products:pages.<slug>). */
@@ -440,7 +446,7 @@ export function Related({ p }: { p: ProductPageContent }) {
           {visibleRelated(p.slug, p.related).map((slug) => {
             const r = PRODUCT_META[slug];
             const Icon = PRODUCT_ICONS[slug];
-            const photo = PRODUCT_PHOTOS[slug];
+            const photo = RELATED_PHOTOS[slug] ?? PRODUCT_PHOTOS[slug];
             return (
               <li key={slug}>
                 <HomeLink to={r.route} className="hv-lift group flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-neutral-200 bg-white">

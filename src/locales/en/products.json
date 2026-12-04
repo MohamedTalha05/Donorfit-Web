@@ -263,20 +263,40 @@
       ],
       "faqs": [
         {
-          "question": "Can we run one-to-one and pooled sponsorships?",
-          "answer": "Yes. Donorfit supports one-to-one sponsorships, co-sponsorships with several sponsors per beneficiary, and community project sponsorships."
+          "question": "What is Donorfit and who is it for?",
+          "answer": "Donorfit is a CRM built for NGOs, trusts and foundations to manage donors, sponsors, donations, and reporting in one place. It's designed for organisations that run sponsorship programmes, fundraising campaigns, or recurring giving."
         },
         {
-          "question": "How are sensitive beneficiary records protected?",
-          "answer": "Records are protected with granular, role-based permissions so field workers and administrators only access what they need, and unauthorised export is prevented."
+          "question": "How is it different from a generic CRM or Excel?",
+          "answer": "Generic CRMs aren't built for donation receipts, sponsor-beneficiary links, or compliance reports, so you end up with workarounds. Donorfit comes with these built in, so your team spends less time on spreadsheets and more time on your mission."
         },
         {
-          "question": "Does Sponsorship support SEPA Direct Debit?",
-          "answer": "Yes. Sponsors can give by SEPA Direct Debit or card, with mandates handled for you and automatic retries for failed payments."
+          "question": "Can it handle both one-time donations and recurring sponsorships?",
+          "answer": "Yes. You can record one-time gifts and set up monthly, quarterly, or annual sponsorships with automatic reminders and renewals."
         },
         {
-          "question": "How do sponsors receive progress updates?",
-          "answer": "Your team sends education milestones, progress reports and thank-you updates through a secure digital portal."
+          "question": "Can we manage multiple programmes or campaigns in one account?",
+          "answer": "Yes. Create separate programmes, campaigns, or projects and track donations, donors, and reports for each, or view everything together."
+        },
+        {
+          "question": "Can we link a sponsor to a specific beneficiary?",
+          "answer": "Yes. You can map each sponsor to a child, student, family, or project and keep the full history of that relationship in one profile."
+        },
+        {
+          "question": "Can we send sponsors updates, photos, and progress reports?",
+          "answer": "Yes. Share updates by email, WhatsApp, or SMS, individually or to groups of sponsors."
+        },
+        {
+          "question": "Does it track donor history and communication?",
+          "answer": "Every donor profile shows their donations, receipts, messages, and notes, so anyone on your team can pick up a conversation with full context."
+        },
+        {
+          "question": "Can we segment donors?",
+          "answer": "Yes. Filter by donation amount, frequency, city, or campaign, and use these segments for targeted campaigns."
+        },
+        {
+          "question": "Does it help with donor retention?",
+          "answer": "Yes. It flags lapsed or at-risk donors and sends renewal reminders and thank-you messages, so you can reach out before donors drift away."
         }
       ],
       "cta": {
@@ -772,7 +792,7 @@
     "faqTitle": "{{name}} questions",
     "faqSub": "Can’t find your answer? Our team is happy to help.",
     "relatedTitle": "Works well with",
-    "relatedSub": "Products organisations often use alongside {{name}}.",
+    "relatedSub": "Add-ons our customers often use alongside {{name}}.",
     "exampleNote": "Preview shows example data.",
     "builtFor": "Built for"
   },
