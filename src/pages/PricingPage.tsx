@@ -5,9 +5,24 @@ import { isHiddenProduct } from '../data/productPages.ts';
 import { useFormat, useI18n, useT, useTx } from '../i18n/index.tsx';
 import {
   ArrowRight,
-  BadgePercent,
   BellRing,
+  Building2,
+  ChartColumn,
   Check,
+  FileCheck2,
+  Heart,
+  HeartHandshake,
+  Languages,
+  LayoutTemplate,
+  Mail,
+  Megaphone,
+  MessagesSquare,
+  Percent,
+  Share2,
+  Upload,
+  UserRound,
+  Users,
+  Webhook,
   ChevronDown,
   CreditCard,
   PiggyBank,
@@ -81,6 +96,35 @@ const BILLING_FEATURES: { key: string; icon: LucideIcon }[] = [
   { key: 'compliance', icon: Globe2 },
 ];
 
+interface Benefit {
+  title: string;
+  text: string;
+}
+
+/** Icons for organisation benefits 2–12 (the first, 0% fees, is shown as a highlight card). Order matches company.json → pricing.plan.orgFeatures. */
+const ORG_ICONS: LucideIcon[] = [
+  ChartColumn, // Reports & Dashboards
+  Share2, // Omnichannel Fundraising
+  FileCheck2, // Automated Tax Receipts
+  LayoutTemplate, // Custom Donation Forms
+  Mail, // Email Integrations
+  MessagesSquare, // WhatsApp & SMS
+  Upload, // Data Import
+  Megaphone, // Marketing Integrations
+  Webhook, // API & Webhooks
+  Globe2, // Global Reach
+  Users, // Team Management
+];
+
+/** Icons for donor benefits. Order matches company.json → pricing.plan.donorFeatures. */
+const DONOR_ICONS: LucideIcon[] = [
+  CreditCard, // Multiple Payment Options
+  Languages, // Multi-language Donation Experience
+  Receipt, // Automated Donation Receipts
+  UserRound, // Dedicated Donor Portal
+  Heart, // Optional Contributions
+];
+
 /* ------------------------------------------------------------------ */
 
 function SignupLink({ children, className = '' }: { children: React.ReactNode; className?: string }) {
@@ -102,7 +146,9 @@ export default function PricingPage() {
   const { eur } = useFormat();
   const { locale } = useI18n();
 
-  const planFeatures = tx<string[]>('pricing.plan.features');
+  const orgFeatures = tx<Benefit[]>('pricing.plan.orgFeatures') ?? [];
+  const donorFeatures = tx<Benefit[]>('pricing.plan.donorFeatures') ?? [];
+  const [orgHero, ...orgRest] = orgFeatures;
   const heroStats = tx<{ value: string; label: string }[]>('pricing.hero.stats');
   const pricingFaqs = tx<{ q: string; a: string }[]>('pricing.faq.items');
   registerFaqs(pricingFaqs?.map((f) => ({ question: f.q, answer: f.a })));
@@ -126,11 +172,6 @@ export default function PricingPage() {
       {/* 1. HERO */}
       <section className="pt-12 sm:pt-20 lg:pt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center space-y-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
-            <BadgePercent className="w-3.5 h-3.5 text-emerald-600" aria-hidden="true" />
-            <span>{t('pricing.hero.eyebrow')}</span>
-          </div>
-
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-neutral-950 font-display leading-[1.08]">
             {t('pricing.hero.titleLead')}{' '}
             <span className="bg-gradient-to-r from-emerald-700 via-emerald-600 to-brand-600 bg-clip-text text-transparent">
@@ -178,13 +219,14 @@ export default function PricingPage() {
           </h2>
         </div>
 
-        <div className="relative rounded-3xl bg-white border border-emerald-200 shadow-xl shadow-neutral-900/5 overflow-hidden">
+        <div className="relative rounded-3xl bg-white border border-emerald-200 shadow-xl shadow-neutral-900/5 overflow-clip">
           <div aria-hidden="true" className="absolute inset-0 bg-hero-glow pointer-events-none" />
           <div aria-hidden="true" className="accent-hairline absolute inset-x-10 top-0 h-px" />
 
           <div className="relative grid lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
             {/* Price column */}
             <div className="p-8 sm:p-10 lg:border-r border-b lg:border-b-0 border-neutral-200/80 flex flex-col gap-6">
+              <div className="flex flex-col gap-6 lg:sticky lg:top-28">
               <div className="space-y-2">
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold ring-1 ring-emerald-200">
                   {t('pricing.plan.badge')}
@@ -200,6 +242,7 @@ export default function PricingPage() {
               </div>
 
               <SignupLink className="w-full px-6 py-3.5 text-sm">{t('pricing.plan.cta')}</SignupLink>
+              </div>
 
               <div className="space-y-2 text-xs text-neutral-600 leading-relaxed border-t border-neutral-200/80 pt-5 mt-auto">
                 <p>
@@ -212,21 +255,81 @@ export default function PricingPage() {
               </div>
             </div>
 
-            {/* Features */}
-            <div className="p-8 sm:p-10">
-              <h3 className="text-sm font-bold text-neutral-900 uppercase tracking-wider mb-6">{t('pricing.plan.includedTitle')}</h3>
-              <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3.5">
-                {planFeatures.map((text, i) => (
-                  <li key={i} className="flex items-start gap-3 text-sm text-neutral-700">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-50 ring-1 ring-emerald-200">
-                      <Check className="w-3 h-3 text-emerald-700 stroke-[3]" aria-hidden="true" />
-                    </span>
-                    <span>
-                      {text}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+            {/* Benefits */}
+            <div className="p-6 sm:p-10 space-y-10">
+              {/* Organisation benefits */}
+              <div>
+                <h3 className="flex items-center gap-3 mb-5">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-md shadow-emerald-600/30">
+                    <Building2 className="w-4.5 h-4.5" aria-hidden="true" />
+                  </span>
+                  <span className="text-lg font-extrabold text-neutral-950 font-display">{t('pricing.plan.orgTitle')}</span>
+                </h3>
+
+                {orgHero && (
+                  <div className="relative mb-4 overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-600 via-emerald-700 to-navy-950 p-5 sm:p-6 text-white shadow-lg shadow-emerald-900/20">
+                    <div aria-hidden="true" className="absolute -right-6 -top-10 text-[8rem] font-extrabold leading-none text-white/10 font-display select-none">0%</div>
+                    <div className="relative flex items-start gap-4">
+                      <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25">
+                        <Percent className="w-5 h-5" aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-base sm:text-lg font-bold leading-snug">{orgHero.title}</p>
+                        <p className="mt-1 text-sm text-emerald-50/90">{orgHero.text}</p>
+                      </div>
+                    </div>
+                  </div>
+                )}
+
+                <ul className="grid sm:grid-cols-2 gap-3">
+                  {orgRest.map((f, i) => {
+                    const Icon = ORG_ICONS[i] ?? Check;
+                    return (
+                      <li
+                        key={f.title}
+                        className="group flex items-start gap-3 rounded-2xl border border-neutral-200/80 bg-white/80 p-4 transition-all hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-md hover:shadow-emerald-900/5"
+                      >
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 ring-1 ring-emerald-200 transition-colors group-hover:bg-emerald-600 group-hover:text-white group-hover:ring-emerald-600">
+                          <Icon className="w-4 h-4" aria-hidden="true" />
+                        </span>
+                        <div className="min-w-0">
+                          <p className="text-sm font-bold text-neutral-950 hyphens-auto">{f.title}</p>
+                          <p className="mt-0.5 text-[13px] leading-relaxed text-neutral-600">{f.text}</p>
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+
+              {/* Donor benefits */}
+              <div className="rounded-3xl bg-gradient-to-br from-brand-50 via-white to-emerald-50/60 p-5 sm:p-6 ring-1 ring-brand-200/70">
+                <h3 className="flex items-center gap-3 mb-5">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-navy-950 text-white shadow-md shadow-navy-950/30">
+                    <HeartHandshake className="w-4.5 h-4.5" aria-hidden="true" />
+                  </span>
+                  <span className="text-lg font-extrabold text-neutral-950 font-display">{t('pricing.plan.donorTitle')}</span>
+                </h3>
+                <ul className="grid sm:grid-cols-2 gap-3">
+                  {donorFeatures.map((f, i) => {
+                    const Icon = DONOR_ICONS[i] ?? Check;
+                    return (
+                      <li
+                        key={f.title}
+                        className={`flex items-start gap-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-neutral-200/80 ${i === 0 ? 'sm:col-span-2' : ''}`}
+                      >
+                        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 ring-1 ring-brand-200">
+                          <Icon className="w-4 h-4" aria-hidden="true" />
+                        </span>
+                        <div className="min-w-0">
+                          <p className="text-sm font-bold text-neutral-950">{f.title}</p>
+                          <p className="mt-0.5 text-[13px] leading-relaxed text-neutral-600">{f.text}</p>
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
             </div>
           </div>
         </div>

@@ -285,9 +285,9 @@
   "pricing": {
     "hero": {
       "eyebrow": "Pricing",
-      "titleLead": "Free fundraising.",
-      "titleHighlight": "€0, with no fees on your donations.",
-      "intro": "No platform fee, no transaction fees and no processing charges passed on to you, so 100% of every donation goes to your cause.",
+      "titleLead": "Zero Fees.",
+      "titleHighlight": "100% Yours",
+      "intro": "Enjoy 0% platform fees and 0% payment gateway charges. Keep 100% of what you collect.",
       "startFree": "Sign Up for Free",
       "stats": [
         {
@@ -318,29 +318,79 @@
       "noteExclusiveBefore": "*To get the exclusive features",
       "noteExclusiveLink": "contact us",
       "noteExclusiveAfter": ".",
-      "includedTitle": "Everything included",
-      "features": [
-        "0% platform fees",
-        "0% transaction fees",
-        "No mandatory platform charges for organisations",
-        "Optional donor contributions support Donorfit",
-        "Access basic reports and dashboards",
-        "Embedded Donation Forms with customisation",
-        "Multiple payment methods through your payment provider, such as PayPal, credit card, Google Pay, Apple Pay, SEPA, Bancontact, EPS and iDEAL",
-        "Create touchpoints for all your channels",
-        "Generate QR codes for your donation box",
-        "Basic email functionality for system notifications (on/off)",
-        "Predefined donation tax receipt templates for automatic generation",
-        "Access to API + webhooks for real-time integration workflows",
-        "Automated reconciliation possibilities",
-        "Custom email provider",
-        "Import functionality",
-        "Dedicated donor portal",
-        "Multiple team users",
-        "Internal team chat support",
-        "Integration with Brevo, Mailchimp for newsletters",
-        "WhatsApp and SMS communication",
-        "5 languages – 39 currencies"
+      "orgTitle": "Organisation benefits",
+      "orgFeatures": [
+        {
+          "title": "0% Platform Fees & 0% Payment Gateway Fees",
+          "text": "Collect more. Pay nothing in fees."
+        },
+        {
+          "title": "Reports & Dashboards",
+          "text": "Access basic donation reports and dashboards."
+        },
+        {
+          "title": "Omnichannel Fundraising",
+          "text": "Create donation touchpoints across all your channels."
+        },
+        {
+          "title": "Automated Tax Receipts",
+          "text": "Generate receipts using predefined templates."
+        },
+        {
+          "title": "Custom Donation Forms",
+          "text": "Create and customise embedded donation forms."
+        },
+        {
+          "title": "Email Integrations",
+          "text": "Custom email provider and basic system notifications."
+        },
+        {
+          "title": "WhatsApp & SMS",
+          "text": "Communicate with donors through messaging channels."
+        },
+        {
+          "title": "Data Import",
+          "text": "Import existing organisation and donor data."
+        },
+        {
+          "title": "Marketing Integrations",
+          "text": "Connect Brevo and Mailchimp for newsletters."
+        },
+        {
+          "title": "API & Webhooks",
+          "text": "Build real-time integrations and automated workflows."
+        },
+        {
+          "title": "Global Reach",
+          "text": "Support for 5 languages and 39 currencies."
+        },
+        {
+          "title": "Team Management",
+          "text": "Multiple team users and internal team chat support."
+        }
+      ],
+      "donorTitle": "Donor benefits",
+      "donorFeatures": [
+        {
+          "title": "Multiple Payment Options",
+          "text": "Donate using supported payment methods such as PayPal, credit cards, Google Pay, Apple Pay, SEPA, Bancontact, EPS and iDEAL."
+        },
+        {
+          "title": "Multi-language Donation Experience",
+          "text": "Make donations in a familiar language with support for 5 languages."
+        },
+        {
+          "title": "Automated Donation Receipts",
+          "text": "Receive donation receipts generated automatically by the organisation."
+        },
+        {
+          "title": "Dedicated Donor Portal",
+          "text": "Access a dedicated portal for donor-related information and available account services."
+        },
+        {
+          "title": "Optional Contributions",
+          "text": "Optionally contribute towards supporting the Donorfit platform."
+        }
       ]
     },
     "model": {

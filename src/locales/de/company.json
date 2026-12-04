@@ -285,9 +285,9 @@
   "pricing": {
     "hero": {
       "eyebrow": "Preise",
-      "titleLead": "Kostenloses Fundraising.",
-      "titleHighlight": "0 €, ohne Gebühren auf Ihre Spenden.",
-      "intro": "Keine Plattformgebühr, keine Transaktionsgebühren und keine Zahlungsgebühren, die an Sie weitergegeben werden – so gehen 100 % jeder Spende an Ihr Anliegen.",
+      "titleLead": "Null Gebühren.",
+      "titleHighlight": "100 % für Sie",
+      "intro": "Profitieren Sie von 0 % Plattformgebühren und 0 % Gebühren für Zahlungsanbieter. Behalten Sie 100 % dessen, was Sie sammeln.",
       "startFree": "Kostenlos registrieren",
       "stats": [
         {
@@ -318,29 +318,79 @@
       "noteExclusiveBefore": "*Für die exklusiven Funktionen",
       "noteExclusiveLink": "kontaktieren Sie uns",
       "noteExclusiveAfter": ".",
-      "includedTitle": "Alles inklusive",
-      "features": [
-        "0 % Plattformgebühren",
-        "0 % Transaktionsgebühren",
-        "Keine verpflichtenden Plattformkosten für Organisationen",
-        "Freiwillige Spenderbeiträge unterstützen Donorfit",
-        "Zugriff auf grundlegende Berichte und Dashboards",
-        "Eingebettete Spenden­formulare mit Anpassungsmöglichkeiten",
-        "Zahlreiche Zahlungsarten über Ihren Zahlungsanbieter, z. B. PayPal, Kreditkarte, Google Pay, Apple Pay, SEPA, Bancontact, EPS und iDEAL",
-        "Touchpoints für alle Ihre Kanäle erstellen",
-        "QR-Codes für Ihre Spendenbox erstellen",
-        "Grundlegende E-Mail-Funktionen für Systembenachrichtigungen (ein/aus)",
-        "Vordefinierte Vorlagen für die automatische Erstellung von Zuwendungs­bestätigungen",
-        "Zugriff auf API + Webhooks für Integrations-Workflows in Echtzeit",
-        "Möglichkeiten zum automatisierten Abgleich",
-        "Eigener E-Mail-Anbieter",
-        "Importfunktion",
-        "Eigenes Spenderportal",
-        "Mehrere Teamnutzer:innen",
-        "Support über internen Team-Chat",
-        "Integration mit Brevo und Mailchimp für Newsletter",
-        "Kommunikation per WhatsApp und SMS",
-        "5 Sprachen – 39 Währungen"
+      "orgTitle": "Vorteile für Organisationen",
+      "orgFeatures": [
+        {
+          "title": "0 % Plattformgebühren & 0 % Gebühren für Zahlungsanbieter",
+          "text": "Mehr sammeln. Keine Gebühren zahlen."
+        },
+        {
+          "title": "Berichte & Dashboards",
+          "text": "Zugriff auf grundlegende Spendenberichte und Dashboards."
+        },
+        {
+          "title": "Omnichannel-Fundraising",
+          "text": "Spenden-Touchpoints über alle Ihre Kanäle erstellen."
+        },
+        {
+          "title": "Automatische Zuwendungs­bestätigungen",
+          "text": "Bestätigungen mit vordefinierten Vorlagen erstellen."
+        },
+        {
+          "title": "Individuelle Spendenformulare",
+          "text": "Eingebettete Spendenformulare erstellen und anpassen."
+        },
+        {
+          "title": "E-Mail-Integrationen",
+          "text": "Eigener E-Mail-Anbieter und grundlegende Systembenachrichtigungen."
+        },
+        {
+          "title": "WhatsApp & SMS",
+          "text": "Mit Spender:innen über Messaging-Kanäle kommunizieren."
+        },
+        {
+          "title": "Datenimport",
+          "text": "Bestehende Organisations- und Spenderdaten importieren."
+        },
+        {
+          "title": "Marketing-Integrationen",
+          "text": "Brevo und Mailchimp für Newsletter anbinden."
+        },
+        {
+          "title": "API & Webhooks",
+          "text": "Echtzeit-Integrationen und automatisierte Workflows aufbauen."
+        },
+        {
+          "title": "Globale Reichweite",
+          "text": "Unterstützung für 5 Sprachen und 39 Währungen."
+        },
+        {
+          "title": "Teamverwaltung",
+          "text": "Mehrere Teamnutzer:innen und Support über internen Team-Chat."
+        }
+      ],
+      "donorTitle": "Vorteile für Spender:innen",
+      "donorFeatures": [
+        {
+          "title": "Vielfältige Zahlungsoptionen",
+          "text": "Spenden mit unterstützten Zahlungsarten wie PayPal, Kreditkarte, Google Pay, Apple Pay, SEPA, Bancontact, EPS und iDEAL."
+        },
+        {
+          "title": "Mehrsprachiges Spendenerlebnis",
+          "text": "In einer vertrauten Sprache spenden – mit Unterstützung für 5 Sprachen."
+        },
+        {
+          "title": "Automatische Spendenquittungen",
+          "text": "Automatisch von der Organisation erstellte Spendenquittungen erhalten."
+        },
+        {
+          "title": "Eigenes Spenderportal",
+          "text": "Zugang zu einem eigenen Portal für spenderbezogene Informationen und verfügbare Kontofunktionen."
+        },
+        {
+          "title": "Freiwillige Beiträge",
+          "text": "Freiwillig zur Unterstützung der Donorfit-Plattform beitragen."
+        }
       ]
     },
     "model": {
